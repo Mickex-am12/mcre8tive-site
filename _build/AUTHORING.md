@@ -40,7 +40,9 @@ the HTML is built here with Python and committed.
 6. Mark the topic `[x]` in `CONTENT_PLAN.md` with the date and slug.
    When fewer than 6 topics are left, add 10 new ones in the same style, based on
    what small business owners are searching for now and on Michael's services.
-7. Commit with message `Blog: <title>` and push to `main`.
+7. Commit with message `Blog: <title>` and push to `main`. Commit as
+   `git -c user.name="Michael Adeyemi" -c user.email="101304251+Mickex-am12@users.noreply.github.com" commit ...`.
+   Netlify's free plan only deploys commits from this GitHub account; any other author email makes the deploy fail.
 8. After it is live, confirm `https://mcre8tive.com/blog/<slug>/` loads, then report
    the title and link.
 
