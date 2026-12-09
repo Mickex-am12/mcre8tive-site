@@ -1,0 +1,36 @@
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+# Send www to the main domain
+[[redirects]]
+  from = "https://www.mcre8tive.com/*"
+  to = "https://mcre8tive.com/:splat"
+  status = 301
+  force = true
+
+# Keep the page generator source private
+[[redirects]]
+  from = "/_build/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+# Send the old Netlify address to the real domain (avoids duplicate pages in Google)
+[[redirects]]
+  from = "https://jocular-dieffenbachia-7f2198.netlify.app/*"
+  to = "https://mcre8tive.com/:splat"
+  status = 301
+  force = true

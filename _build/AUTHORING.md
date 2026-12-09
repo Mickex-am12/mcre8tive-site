@@ -1,0 +1,53 @@
+# Publishing a new blog post on mcre8tive.com
+
+This repository is the live website. Netlify publishes the `main` branch automatically,
+so a pushed commit goes live within a minute or two. There is no build step on Netlify:
+the HTML is built here with Python and committed.
+
+## Steps for each new post
+
+1. Open `_build/CONTENT_PLAN.md`. Take the first topic marked `[ ]`.
+   Skip any topic that overlaps an existing post in `_build/posts.py`.
+2. Research it on the web. Use current, primary sources (official pricing pages,
+   Google/Meta documentation, platform help centres, reputable industry studies).
+   Every price, statistic and feature claim must come from a source you read today.
+   Never invent statistics, client stories, quotes or results.
+3. Write the post as a new dict at the TOP of the `POSTS` list in `_build/posts.py`,
+   with the same fields as the existing posts:
+   - `slug`: short, lowercase, hyphenated, matching the main search phrase.
+   - `category`: one of Web Design, SEO, Paid Ads, Automation, Social Media, Email Marketing.
+   - `date`: today's date, YYYY-MM-DD (Africa/Lagos).
+   - `read`: estimated reading time, e.g. "7 min read" (about 230 words a minute).
+   - `title`: the question or promise a small business owner would search for.
+   - `seo_title`: under 60 characters, ending "| M_Cre8tive".
+   - `meta`: 140 to 160 characters, with the answer in it.
+   - `summary`: the direct answer in 2 to 4 sentences. It is shown as "Quick answer"
+     and is what AI search tools quote, so it must stand on its own.
+   - `body`: HTML, 1,200 to 1,800 words. Use `<h2>`/`<h3>`, short paragraphs,
+     `<ul>`/`<ol>`, and a `<div class="table-wrap"><table>…</table></div>` where a comparison helps.
+     Link to 1 or 2 relevant pages on the site (a service page under /services/,
+     /pricing/, or an earlier post) with plain `<a href="/…/">` links.
+     End with a short section on what to do next that mentions the free website audit (`/#audit`).
+   - `faqs`: 4 or 5 `(question, answer)` tuples; answers 1 to 3 sentences.
+   - `sources`: list of `(name, url)` tuples for every source used.
+   Escape any `"""` inside body text. Write in plain, friendly British-neutral English
+   for small business owners in the US, UK and Canada. Voice: Michael, first person
+   where natural ("I usually recommend…"). No hype, no emoji, no filler.
+4. Run `python3 _build/build.py`. It rebuilds every page, the blog index, the
+   homepage's latest-posts cards, `sitemap.xml` and `llms.txt`.
+5. Check: the build printed no errors; `blog/<slug>/index.html` exists; the page's
+   JSON-LD parses (`python3 -c` with `json.loads`); no `{{`, `None` or `TODO` in the output.
+6. Mark the topic `[x]` in `CONTENT_PLAN.md` with the date and slug.
+   When fewer than 6 topics are left, add 10 new ones in the same style, based on
+   what small business owners are searching for now and on Michael's services.
+7. Commit with message `Blog: <title>` and push to `main`.
+8. After it is live, confirm `https://mcre8tive.com/blog/<slug>/` loads, then report
+   the title and link.
+
+## Rules
+
+- One post per run. Quality over volume: Google's spam policies penalise mass-produced,
+  low-value pages, so each post must answer its question better than what ranks today.
+- Never change prices, services, reviews, contact details, legal pages or design
+  unless the task says so.
+- If research can't support a solid post on the topic, pick the next topic instead.

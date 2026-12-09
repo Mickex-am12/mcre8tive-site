@@ -1,0 +1,240 @@
+# Blog posts for mcre8tive.com. Body is HTML. Edit here, then run: python3 _build/build.py
+# Facts and prices were checked in December 2026; recheck sources before major updates.
+
+POSTS = [
+{
+  "slug": "small-business-website-cost",
+  "category": "Web Design",
+  "date": "2026-12-07",
+  "read": "8 min read",
+  "title": "How Much Does a Small Business Website Cost in 2026?",
+  "seo_title": "Small Business Website Cost in 2026 | M_Cre8tive",
+  "meta": "Most small business websites cost $1,500 to $5,000 with a freelancer or studio. See 2026 price ranges, ongoing costs and how to avoid overpaying.",
+  "summary": "Most small service businesses spend between $1,500 and $5,000 on a professionally built website. A do-it-yourself site on a builder costs a few hundred dollars a year, freelancers charge roughly $500 to $10,000, and agencies usually start around $3,000. On top of the build, budget for yearly running costs: a platform plan or hosting, a domain and some maintenance.",
+  "body": """
+<h2>Website cost at a glance</h2>
+<p>The price of a website depends mostly on who builds it and how much custom work it needs. These are typical 2026 ranges for a small business site:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Option</th><th>Typical cost</th><th>Best for</th></tr></thead>
+<tbody>
+<tr><td>Do it yourself on a website builder</td><td>About $230–$1,200 a year in plan fees</td><td>Brand-new businesses with more time than budget</td></tr>
+<tr><td>Freelance web designer</td><td>$500–$10,000+ one time</td><td>Most small service businesses</td></tr>
+<tr><td>Small studio</td><td>$1,000–$8,000 one time</td><td>Businesses wanting custom design and strategy</td></tr>
+<tr><td>Agency</td><td>$3,000–$30,000+ one time</td><td>Larger sites, complex features, bigger teams</td></tr>
+<tr><td>Large ecommerce or custom build</td><td>$10,000–$50,000+</td><td>Big online stores and web applications</td></tr>
+</tbody></table></div>
+<p>The builder figure uses Squarespace's current plans, which run from $19 to $99 a month on annual billing. The other ranges come from published 2026 pricing surveys listed in the sources at the end of this article.</p>
+<p>For most small service businesses, such as cleaners, consultants, clinics, salons and contractors, the realistic budget for a professional site is <strong>$1,500 to $5,000</strong>. Spend much less and you are usually paying for a lightly edited template. Spend much more and you should be getting custom features, large amounts of content or ongoing marketing.</p>
+
+<h2>What actually drives the price</h2>
+<ul>
+<li><strong>Number of pages.</strong> A 5-page site (home, services, about, contact, one landing page) costs far less than a 20-page site with a page for every service and location.</li>
+<li><strong>Custom design or template.</strong> Adapting a good template is quicker. A design built around your brand and customers takes longer, and usually converts better.</li>
+<li><strong>Copywriting.</strong> If the designer writes your content, expect to pay more. Good copy is often the single biggest factor in whether visitors get in touch.</li>
+<li><strong>Online store.</strong> Selling products adds product setup, payments, shipping and tax settings.</li>
+<li><strong>Integrations.</strong> Booking systems, CRMs, email marketing, live chat and payment gateways each add setup time.</li>
+<li><strong>SEO setup.</strong> Page titles, descriptions, structured data, speed work and analytics should be included. Ask, because some cheap quotes leave them out.</li>
+</ul>
+
+<h2>The ongoing costs people forget</h2>
+<p>A website is not a one-time purchase. Plan for these yearly costs:</p>
+<ul>
+<li><strong>Platform plan or hosting.</strong> Squarespace costs $19–$99 a month on annual billing, depending on the plan. A WordPress site needs hosting instead, which typically runs about $40–$150 a year for a small business on shared hosting, more for faster managed hosting.</li>
+<li><strong>Domain name.</strong> Usually around $12–$25 a year. Squarespace includes the first year free on annual plans.</li>
+<li><strong>Premium themes, plugins and apps.</strong> Common on WordPress; often $0–$300 a year.</li>
+<li><strong>Maintenance.</strong> Updates, backups, small edits and security checks. Some owners do this themselves; others pay a monthly care plan.</li>
+<li><strong>Email.</strong> A professional address such as you@yourbusiness.com is usually a small monthly fee per user.</li>
+</ul>
+
+<h2>Cheap website vs. a website that pays for itself</h2>
+<p>The real question is not what a website costs, but what it brings in. A $600 site that never generates an enquiry is more expensive than a $3,000 site that wins two new clients a month. When comparing quotes, ask what the designer does to turn visitors into enquiries: clear calls to action, fast loading, trust signals such as reviews, and tracking so you can see what is working.</p>
+
+<h2>How to avoid overpaying</h2>
+<ol>
+<li><strong>Write down what the site must do.</strong> List your pages, features and the one action you want visitors to take.</li>
+<li><strong>Ask for a fixed, written quote</strong> that lists pages, revisions and what is not included.</li>
+<li><strong>Check the portfolio</strong> for sites similar to yours, and ask whether past clients got enquiries after launch.</li>
+<li><strong>Make sure you own everything:</strong> the domain, the website account and your content should be in your name.</li>
+<li><strong>Ask about SEO and speed</strong> before you sign, not after launch.</li>
+<li><strong>Budget for year two.</strong> Add platform, domain and maintenance costs to the build price.</li>
+</ol>
+
+<h2>What M_Cre8tive charges</h2>
+<p>To keep things transparent, here are our starting prices. Every project gets a fixed written quote after a free call.</p>
+<ul>
+<li><strong>Starter, from $1,200:</strong> up to 5 pages, mobile-ready design, contact form and basic SEO. Usually 2–3 weeks.</li>
+<li><strong>Growth, from $2,500:</strong> up to 10 pages, custom design, blog, full on-page SEO and booking or CRM integration.</li>
+<li><strong>Premium, from $4,500:</strong> 15+ pages or an online store, custom features and copywriting included.</li>
+</ul>
+<p>You choose the platform: WordPress, Squarespace, Shopify or custom code. Not sure which? Read our <a href="/blog/squarespace-vs-wordpress/">Squarespace vs WordPress comparison</a>, or see the full details on the <a href="/services/web-design/">web design service page</a>.</p>
+""",
+  "faqs": [
+    ("How much should a small business pay for a website?", "Most small service businesses pay between $1,500 and $5,000 for a professionally built website from a freelancer or small studio. Simple template sites can cost less, and large or ecommerce sites can cost $10,000 or more."),
+    ("What are the monthly costs of a business website?", "Expect a platform plan or hosting fee, a domain, and optional maintenance. On Squarespace, plans cost $19 to $99 a month on annual billing. A WordPress site needs hosting, typically about $40 to $150 a year for a small site, plus a domain of around $12 to $25 a year."),
+    ("Is it cheaper to build a website yourself?", "Building it yourself on a website builder costs only the plan fee, but takes time, and the result depends on your design and copywriting skills. Many businesses start with a DIY site and hire a professional once they need it to bring in leads."),
+    ("How long does it take to build a small business website?", "A professionally built 5-page website usually takes 2 to 3 weeks. Larger sites with 10 or more pages typically take 4 to 6 weeks, depending on how quickly content and feedback arrive."),
+  ],
+  "sources": [
+    ("Squarespace pricing (official)", "https://www.squarespace.com/pricing"),
+    ("WebFX: How much does a website cost in 2026", "https://www.webfx.com/web-design/pricing/Website-Costs/"),
+    ("SleekSky: How much should a small business website cost in 2026", "https://dev.to/sleeksky/how-much-should-a-small-business-website-cost-in-2026-ofn"),
+    ("FormGrid: How much does a small business website cost in 2026", "https://dev.to/allenarduino/how-much-does-a-small-business-website-cost-in-2026-2i0k"),
+    ("WebsiteSetup: Small business website costs 2026", "https://websitesetup.org/website-cost/amp"),
+  ],
+},
+{
+  "slug": "squarespace-vs-wordpress",
+  "category": "Web Design",
+  "date": "2026-12-07",
+  "read": "8 min read",
+  "title": "Squarespace vs WordPress for Small Businesses: Which Should You Choose in 2026?",
+  "seo_title": "Squarespace vs WordPress for Small Business (2026)",
+  "meta": "Squarespace is easier and all-in-one; WordPress is more flexible and scalable. Compare costs, SEO, design and upkeep to choose the right platform.",
+  "summary": "Choose Squarespace if you want a polished website that is easy to update, with hosting, security and updates handled for you, and you do not need unusual features. Choose WordPress if you plan to publish a lot of content, need custom functionality or want full control over hosting and code. Both can rank well on Google when they are set up properly.",
+  "body": """
+<h2>The short version</h2>
+<p>I have built websites on both platforms for more than five years, and the right choice depends far more on your business than on which platform is "better". Squarespace is an all-in-one product: you pay one subscription and get hosting, design tools, security and support. WordPress is free, open-source software that you install on hosting you choose, then extend with themes and plugins.</p>
+
+<h2>Side-by-side comparison</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Squarespace</th><th>WordPress (self-hosted)</th></tr></thead>
+<tbody>
+<tr><td>Cost to run</td><td>$19–$99/month on annual billing, hosting included</td><td>Software is free; hosting roughly $40–$150/year for a small site, plus premium themes or plugins</td></tr>
+<tr><td>Ease of editing</td><td>Very easy drag-and-drop editing</td><td>Easy with a good page builder, but more settings to learn</td></tr>
+<tr><td>Design</td><td>Polished templates; customisable with CSS</td><td>Unlimited, depending on theme and developer</td></tr>
+<tr><td>Maintenance</td><td>Updates and security handled by Squarespace</td><td>You (or your developer) update core, themes and plugins</td></tr>
+<tr><td>SEO</td><td>Solid built-in tools for titles, descriptions, sitemaps and speed</td><td>Full control with plugins such as Rank Math or Yoast</td></tr>
+<tr><td>Online store</td><td>Built into every current plan</td><td>Usually via WooCommerce</td></tr>
+<tr><td>Scaling and custom features</td><td>Limited to what the platform offers</td><td>Almost anything can be added</td></tr>
+<tr><td>Who controls hosting</td><td>Squarespace</td><td>You choose and can move hosts</td></tr>
+</tbody></table></div>
+
+<h2>What each one really costs</h2>
+<p>Squarespace currently has four plans. On annual billing they cost $19 (Basic), $29 (Core), $49 (Plus) and $99 (Advanced) a month; monthly billing costs more, from $25 to $139. Basic charges a 2% transaction fee on online store sales, while Core and above do not. Annual plans include a free domain for the first year.</p>
+<p>WordPress itself is free, but a working site needs hosting and a domain. Shared hosting for a small business site typically costs around $40–$150 a year, and a domain about $12–$25 a year. Many sites also use a premium theme or paid plugins. WordPress can be cheaper to run, but you should budget time or money for updates and security.</p>
+
+<h2>When Squarespace is the better choice</h2>
+<ul>
+<li>You want to update text, images and blog posts yourself without technical help.</li>
+<li>Your site is mainly a brochure, portfolio, booking or small store website.</li>
+<li>You would rather not think about hosting, plugin updates or security patches.</li>
+<li>Design matters to your brand, and you want it to look premium quickly.</li>
+</ul>
+
+<h2>When WordPress is the better choice</h2>
+<ul>
+<li>You plan to publish a lot of content, such as a large blog, resource library or many location pages.</li>
+<li>You need custom features, membership logic, complex forms or integrations Squarespace does not support.</li>
+<li>You want full control over hosting, code and site speed.</li>
+<li>You expect the site to grow into something larger over the next few years.</li>
+</ul>
+
+<h2>What about SEO?</h2>
+<p>Both platforms can rank well. Rankings depend much more on your content, page structure, speed, reviews and links than on the platform. Squarespace covers the essentials out of the box. WordPress gives an experienced developer more control, which helps on larger, content-heavy sites. On either platform, set up page titles and descriptions, a clear page for each service, fast images and Google Search Console.</p>
+
+<h2>Can you switch later?</h2>
+<p>Yes, but it takes work. Pages, images and blog posts can be moved, though designs need rebuilding and every old address needs a redirect to protect your Google rankings. It is cheaper to choose well at the start, which is why we discuss your two- to three-year plans before recommending a platform.</p>
+
+<h2>My recommendation</h2>
+<p>For most small service businesses that want a beautiful site they can manage themselves, Squarespace is the faster, lower-maintenance choice. For businesses that will rely heavily on content marketing or need custom functionality, WordPress is worth the extra setup. If you are unsure, <a href="/#audit">request a free audit</a> and I will recommend the right platform for your goals. You can also see our <a href="/services/web-design/">website packages and prices</a>.</p>
+""",
+  "faqs": [
+    ("Is Squarespace or WordPress better for SEO?", "Both can rank well on Google. Squarespace includes the essential SEO tools by default, while WordPress offers more control through plugins, which helps on large, content-heavy sites. Content quality, page structure, speed and reviews matter more than the platform."),
+    ("Is WordPress cheaper than Squarespace?", "WordPress software is free, and small-business hosting typically costs about $40 to $150 a year, which can be cheaper than Squarespace's $19 to $99 a month on annual billing. However, WordPress needs regular updates and security care, which costs time or money."),
+    ("Which is easier for a small business owner to update?", "Squarespace is generally easier, because its drag-and-drop editor, hosting and updates are all in one place. WordPress is also manageable with a good page builder, but has more settings to learn."),
+    ("Can I move my website from Squarespace to WordPress?", "Yes. Content can be migrated, but the design must be rebuilt and old page addresses should be redirected so you keep your Google rankings."),
+  ],
+  "sources": [
+    ("Squarespace pricing (official)", "https://www.squarespace.com/pricing"),
+    ("WebsiteSetup: Small business website costs 2026", "https://websitesetup.org/website-cost/amp"),
+  ],
+},
+{
+  "slug": "local-seo-checklist",
+  "category": "SEO",
+  "date": "2026-12-07",
+  "read": "9 min read",
+  "title": "The Local SEO Checklist for Service Businesses (2026)",
+  "seo_title": "Local SEO Checklist for Service Businesses (2026)",
+  "meta": "A practical 2026 local SEO checklist: Google Business Profile, reviews, citations, service pages and schema to help your business show up in local results.",
+  "summary": "To rank in local Google results, focus on your Google Business Profile first, especially the primary category, then build a steady flow of reviews, keep your name, address and phone number consistent everywhere, and give every service and area its own clear page on your website. Google ranks local results on relevance, distance and prominence, and you can improve two of the three.",
+  "body": """
+<h2>How Google decides local rankings</h2>
+<p>Google ranks local businesses on three things: <strong>proximity</strong> (how close you are to the searcher), <strong>relevance</strong> (how well your business matches the search) and <strong>prominence</strong> (how well known and trusted you are). You cannot move closer to every customer, but you can improve relevance and prominence, and that is what this checklist covers.</p>
+<p>Industry research gives a sense of what matters most. BrightLocal's grouping of expert surveys estimates that, for the map results, Google Business Profile signals carry about 32% of the weight, reviews about 20% and on-page website signals about 15%. In Whitespark's 2026 survey of local SEO experts, your primary Google Business Profile category was ranked the single most important of 187 factors.</p>
+
+<h2>1. Google Business Profile</h2>
+<ul class="check">
+<li>Claim and verify your profile at business.google.com.</li>
+<li>Choose the most accurate <strong>primary category</strong>. This is the most important local ranking factor, so match it to what customers search for (for example "Plumber", not "Home services").</li>
+<li>Add relevant secondary categories, but only ones that genuinely describe your services.</li>
+<li>Fill in every field: services with descriptions, service areas, opening hours, phone, website and business description.</li>
+<li>Upload real photos of your work, team and premises, and add new ones regularly.</li>
+<li>Post updates, offers or project photos every week or two.</li>
+<li>Answer the questions people ask on your profile.</li>
+</ul>
+
+<h2>2. Reviews</h2>
+<ul class="check">
+<li>Ask every happy customer for a Google review, ideally within a day of finishing the job. A short text or email with your direct review link works best.</li>
+<li>Aim for a steady flow rather than a burst. Recent reviews matter.</li>
+<li>Encourage customers to mention the service they received. A Search Atlas analysis of more than 3,000 Google Business Profiles found that among top-10 local results, review count and keywords in review text were strong differentiators.</li>
+<li>Reply to every review, positive or negative, politely and specifically.</li>
+<li>Never buy reviews or offer rewards for them. It breaks Google's rules and can get reviews removed.</li>
+</ul>
+
+<h2>3. Consistent business details (NAP and citations)</h2>
+<ul class="check">
+<li>Use exactly the same <strong>name, address and phone number</strong> on your website, Google profile, social media and directories.</li>
+<li>List your business on the main directories for your country, such as Bing Places, Apple Business Connect, Yelp and Facebook, plus industry-specific directories.</li>
+<li>Fix old or duplicate listings with outdated addresses or phone numbers.</li>
+<li>Get mentioned on local "best of" lists, chamber of commerce sites and supplier pages. These mentions increasingly influence AI search results too.</li>
+</ul>
+
+<h2>4. Your website</h2>
+<ul class="check">
+<li>Give each main service its own page, with the service and location in the page title and main heading.</li>
+<li>If you serve several towns, create genuinely useful area pages, not copies with the town name swapped.</li>
+<li>Show your phone number and a clear call to action at the top of every page.</li>
+<li>Add LocalBusiness structured data (schema) with your name, address, phone, hours and service area.</li>
+<li>Embed your Google map and link to your Google Business Profile.</li>
+<li>Show reviews and real project photos on your pages.</li>
+<li>Make sure the site loads fast on mobile, where most local searches happen.</li>
+<li>Answer common questions in an FAQ section, which also helps AI assistants quote you.</li>
+</ul>
+
+<h2>5. Local links and mentions</h2>
+<ul class="check">
+<li>Sponsor a local team, charity or event and ask for a link from their website.</li>
+<li>Partner with businesses that serve the same customers (for example, a builder and an electrician).</li>
+<li>Share useful local knowledge with local news sites and blogs.</li>
+</ul>
+
+<h2>6. Track your results</h2>
+<ul class="check">
+<li>Connect Google Search Console and Google Analytics 4 to your website.</li>
+<li>Track calls, form submissions and direction requests from your Google Business Profile.</li>
+<li>Check your rankings for your main "service + area" searches each month.</li>
+<li>Ask ChatGPT and Perplexity which businesses they recommend for your service in your area, and see whether you appear.</li>
+</ul>
+
+<h2>How long does local SEO take?</h2>
+<p>Profile and website fixes can show results within a few weeks, especially in less competitive areas. Building reviews, citations and links is ongoing work, and most businesses see steady gains over three to six months.</p>
+
+<h2>Want help?</h2>
+<p>Our <a href="/services/seo/">Local SEO plan</a> covers Google Business Profile management, on-page optimisation, citations and content for $450 a month, and every client gets a monthly plain-English report. Not sure where you stand? <a href="/#audit">Get a free SEO audit</a>.</p>
+""",
+  "faqs": [
+    ("What is the most important local SEO ranking factor?", "Expert surveys rank the primary category on your Google Business Profile as the most important factor, with proximity to the searcher and keywords in the business name close behind. Reviews and on-page website signals also carry significant weight."),
+    ("How do I get my business in the Google map results?", "Claim and verify your Google Business Profile, choose the most accurate primary category, complete every field, add photos, collect reviews regularly and keep your name, address and phone number consistent across the web."),
+    ("Do reviews help local SEO?", "Yes. Review count, recency and the words customers use in reviews all help, and research suggests reviews become stronger differentiators among the top local results."),
+    ("How long does local SEO take to work?", "Quick fixes to your profile and website can help within a few weeks, while reviews, citations and links build results over three to six months."),
+  ],
+  "sources": [
+    ("BrightLocal: Google's local algorithm and ranking factors", "https://www.brightlocal.com/learn/google-local-algorithm/"),
+    ("Whitespark: 2026 Local Search Ranking Factors", "https://whitespark.ca/local-search-ranking-factors/"),
+    ("Search Engine Journal: Review signals gain influence in top local rankings", "https://www.searchenginejournal.com/review-signals-gain-influence-in-top-google-local-rankings/527878/"),
+    ("StoreRocket: Local SEO ranking factors", "https://storerocket.io/learn/local-seo-ranking-factors"),
+  ],
+},
+]
