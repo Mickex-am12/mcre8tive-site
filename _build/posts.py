@@ -3,6 +3,93 @@
 
 POSTS = [
 {
+  "slug": "google-ads-vs-meta-ads",
+  "category": "Paid Ads",
+  "date": "2026-12-14",
+  "read": "8 min read",
+  "title": "Google Ads vs Meta Ads for Small Businesses: Which Should You Start With?",
+  "seo_title": "Google Ads vs Meta Ads for Small Business | M_Cre8tive",
+  "meta": "Start with Google Ads if people already search for what you sell; start with Meta Ads if they don't. Costs, budgets and a simple way to decide.",
+  "summary": "Start with Google Ads if customers already search for your service, because you reach them at the moment they want to buy. Start with Meta Ads (Facebook and Instagram) if people don't search for what you sell yet, or if your offer sells on looks. Meta leads cost far less on average (about $27 vs about $70 on Google), but Google leads usually arrive with clearer intent.",
+  "body": """
+<p>"Should I run Google Ads or Facebook ads?" is the question I hear most from small business owners who are ready to pay for leads. The honest answer is that they do different jobs. Google catches people who are already looking. Meta (Facebook and Instagram) puts your offer in front of people who weren't looking yet. Pick the one that matches how your customers buy, prove it works, then add the other.</p>
+
+<h2>The core difference: demand capture vs demand creation</h2>
+<p><strong>Google Search ads</strong> appear when someone types a search like "emergency plumber near me" or "Squarespace web designer". You pay when they click. Because they asked for it, the click usually comes with real buying intent.</p>
+<p><strong>Meta ads</strong> appear in Facebook and Instagram feeds, Stories and Reels, based on who people are and what they're interested in, not what they're searching for. You're interrupting their scrolling, so the ad has to earn attention. In return, clicks and leads are much cheaper, and you can reach people before they ever think to search.</p>
+
+<h2>What each one costs in 2026</h2>
+<p>These are industry averages from WordStream by LocaliQ's benchmark reports for US campaigns. Your own numbers will depend on your market, your offer and your landing page, so treat them as a starting point, not a promise.</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Google Search ads</th><th>Meta lead ads</th></tr></thead>
+<tbody>
+<tr><td>Average cost per click</td><td>$5.42</td><td>$1.80</td></tr>
+<tr><td>Average conversion rate</td><td>8.18%</td><td>8.54%</td></tr>
+<tr><td>Average cost per lead</td><td>about $70</td><td>$27.39</td></tr>
+</tbody></table></div>
+<p>The gap changes a lot by industry. A few examples from the same reports:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Industry</th><th>Google cost per lead</th><th>Meta cost per lead</th></tr></thead>
+<tbody>
+<tr><td>Home and home improvement</td><td>$90.92</td><td>$42.95</td></tr>
+<tr><td>Dentists and dental services</td><td>$72.97</td><td>$61.56</td></tr>
+<tr><td>Health and fitness</td><td>$67.36</td><td>$27.11</td></tr>
+<tr><td>Real estate</td><td>$102.51</td><td>$13.74</td></tr>
+<tr><td>Beauty and personal care</td><td>$39.25</td><td>$50.91</td></tr>
+</tbody></table></div>
+<p>Notice that Meta isn't always cheaper: beauty businesses paid less per lead on Google. And a cheap lead isn't a good lead if it never books. Meta's instant lead forms make it very easy to submit details, which keeps cost per lead low but also lets in more people who were only half interested. Judge both platforms on cost per <em>customer</em>, not cost per lead.</p>
+
+<h2>Start with Google Ads if…</h2>
+<ul>
+<li><strong>People already search for your service.</strong> Plumbers, dentists, lawyers, accountants, roofers, web designers: if customers type it into Google when they need it, you want to be there.</li>
+<li><strong>The need is urgent.</strong> Nobody scrolls Instagram hoping to discover a locksmith. They search.</li>
+<li><strong>Each customer is worth a lot.</strong> A $70 lead is cheap if a job is worth $2,000.</li>
+<li><strong>You serve a local area.</strong> Google lets you target by location tightly, and if you're a local service business you may also qualify for <a href="https://support.google.com/localservices/answer/6224841" target="_blank" rel="noopener">Local Services Ads</a>, which show above regular search ads and charge per lead instead of per click.</li>
+</ul>
+
+<h2>Start with Meta Ads if…</h2>
+<ul>
+<li><strong>People don't search for what you sell yet.</strong> A new product, a new kind of service, or something people buy on impulse.</li>
+<li><strong>Your offer sells on looks.</strong> Food, fashion, beauty, interiors, events and fitness transformations do well in a visual feed.</li>
+<li><strong>Your customer is easy to describe</strong> by age, location, life stage or interests (new parents, homeowners, gym-goers), even if they aren't searching.</li>
+<li><strong>You have a strong offer.</strong> A free consultation, a first-visit discount or a useful guide gives scrollers a reason to stop.</li>
+</ul>
+
+<h2>How much budget do you need?</h2>
+<p><strong>Google:</strong> you set an average daily budget. On busy days Google can spend up to twice that amount, but over a month you won't be charged more than 30.4 times your daily budget. A simple way to size it is to work backwards from leads: if your industry's cost per lead is around $70 and you want 10 leads a month to judge results, plan for roughly $700 a month in ad spend.</p>
+<p><strong>Meta:</strong> the platform minimums are tiny (from about $1 a day, and about $5 a day when optimising for conversions), but those budgets won't teach you much. Meta's system learns best once an ad set gets around 50 results in a week. Most small businesses won't reach that at first, and that's fine, but expect results to swing more from week to week while it learns. In practice I'd plan at least $15 to $30 a day for a lead campaign so you get enough data to make decisions within a month.</p>
+<p>Whichever you choose, give it at least four to six weeks before you judge it, and don't change everything every few days.</p>
+
+<h2>The mistakes that waste most small business ad budgets</h2>
+<ol>
+<li><strong>Sending ads to the homepage.</strong> Send people to a page about exactly what the ad promised, with one clear next step.</li>
+<li><strong>No conversion tracking.</strong> If Google or Meta can't see which clicks became enquiries, they can't optimise and you can't tell what's working. Set up tracking before you spend.</li>
+<li><strong>Broad Google keywords with no negative keywords.</strong> "Web design" alone attracts students and job seekers. Add negatives like "jobs", "course" and "free".</li>
+<li><strong>Boosting posts instead of running real campaigns on Meta.</strong> The Boost button is quick but gives you far less control over the goal and audience.</li>
+<li><strong>Slow follow-up.</strong> Leads go cold fast. Reply within minutes during business hours, or set up an automatic reply that books them in.</li>
+</ol>
+
+<h2>So which should you start with?</h2>
+<p>If customers search for what you do, start with Google Search ads and send them to a focused landing page. If they don't, or if your offer is visual, start with Meta lead or traffic campaigns built around a clear offer. Once one platform is bringing in customers at a cost you're happy with, add the other: many businesses use Meta to create interest and Google to catch those people when they search later.</p>
+<p>If you'd like help choosing or setting this up, take a look at my <a href="/services/paid-ads/">Google and Meta ads management</a>. Not sure your website is ready for paid traffic? <a href="/#audit">Get a free website audit</a> and I'll send you a short video showing what to fix before you spend a dollar on ads.</p>
+""",
+  "faqs": [
+    ("Is Google Ads or Facebook Ads better for a small business?", "Neither is better for everyone. Google Ads suits businesses people already search for, especially local and urgent services. Meta Ads suits visual products, new offers and businesses whose customers aren't searching yet."),
+    ("Are Facebook ads cheaper than Google Ads?", "Usually per click and per lead. WordStream by LocaliQ's latest benchmarks show an average Meta lead ad cost per lead of $27.39 against about $70 on Google Search, but Google leads often have stronger buying intent, so compare cost per customer."),
+    ("How much should a small business spend on Google Ads per month?", "Work backwards from your cost per lead. If leads in your industry cost around $70 and you want at least 10 a month to judge results, budget roughly $700 a month in ad spend, plus any management fee."),
+    ("Can I run Google Ads and Meta Ads at the same time?", "Yes, and many businesses do once one platform is working. Meta can build awareness and interest, and Google can capture those people when they search for you later."),
+    ("How long before I know if my ads are working?", "Give a new campaign four to six weeks with stable settings and working conversion tracking. Judge it on enquiries and booked customers, not clicks or likes."),
+  ],
+  "sources": [
+    ("WordStream by LocaliQ: Search advertising benchmarks", "https://localiq.com/blog/search-advertising-benchmarks/"),
+    ("Search Engine Land: Google Ads costs keep rising, but conversion rates improved", "https://searchengineland.com/google-ads-costs-keep-rising-but-conversion-rates-improved-in-2025-451167"),
+    ("WordStream: Facebook ads benchmarks 2026", "https://www.wordstream.com/blog/facebook-ads-benchmarks-2026"),
+    ("Google Ads Help: About spending limits", "https://support.google.com/google-ads/answer/10486637"),
+    ("Google Local Services Ads Help: How leads work", "https://support.google.com/localservices/answer/7195435"),
+    ("Meta Business Help Center: About the learning phase", "https://www.facebook.com/business/help/112167992830700"),
+  ],
+},
+{
   "slug": "small-business-website-cost",
   "category": "Web Design",
   "date": "2026-12-07",

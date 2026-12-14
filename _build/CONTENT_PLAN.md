@@ -7,9 +7,9 @@ Mark done as `[x] YYYY-MM-DD slug`.
 - [x] 2026-12-07 small-business-website-cost
 - [x] 2026-12-07 squarespace-vs-wordpress
 - [x] 2026-12-07 local-seo-checklist
+- [x] 2026-12-14 google-ads-vs-meta-ads
 
 ## Queue
-- [ ] Google Ads vs Meta Ads for small businesses: which should you start with?
 - [ ] How much does SEO cost for a small business?
 - [ ] Why your website gets visitors but no enquiries (and how to fix it)
 - [ ] How to show up in ChatGPT, Gemini and Google AI Overviews as a small business
