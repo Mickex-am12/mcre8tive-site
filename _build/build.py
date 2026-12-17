@@ -21,7 +21,7 @@ e = html.escape
 ORG = {"@type": "ProfessionalService", "@id": SITE + "/#org", "name": "M_Cre8tive", "alternateName": ["mcre8tive", "M Cre8tive", "Mcre8tive"],
   "url": SITE + "/", "logo": SITE + "/assets/img/icon-512.png", "image": SITE + "/assets/img/og-image.jpg",
   "email": "michael@mcre8tive.com", "telephone": "+2348133344414", "priceRange": "$$", "areaServed": "Worldwide",
-  "knowsLanguage": ["en", "es"], "founder": {"@id": SITE + "/about/#michael"}, "sameAs": ["https://www.upwork.com/freelancers/~01d6bae614075f5ee3", "https://www.linkedin.com/in/michael-adeyemi-5896423b3/", "https://www.instagram.com/mcre8tive_/", "https://web.facebook.com/adeyemi.michealoluwaseun.3"]}
+  "knowsLanguage": ["en", "es"], "founder": {"@id": SITE + "/about/#michael"}, "sameAs": ["https://www.upwork.com/freelancers/~01d6bae614075f5ee3", "https://www.linkedin.com/company/mcre8tive/", "https://www.linkedin.com/in/michael-adeyemi-5896423b3/", "https://www.instagram.com/mcre8tive_/", "https://web.facebook.com/adeyemi.michealoluwaseun.3"]}
 PERSON = {"@type": "Person", "@id": SITE + "/about/#michael", "name": "Michael Adeyemi", "jobTitle": "Web Designer & Digital Marketer",
   "worksFor": {"@id": SITE + "/#org"}, "url": SITE + "/about/", "image": SITE + "/assets/img/michael-portrait.webp",
   "knowsLanguage": ["English", "Spanish"], "sameAs": ["https://www.upwork.com/freelancers/~01d6bae614075f5ee3", "https://www.linkedin.com/in/michael-adeyemi-5896423b3/", "https://www.instagram.com/mcre8tive_/", "https://web.facebook.com/adeyemi.michealoluwaseun.3"],
