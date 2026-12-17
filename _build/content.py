@@ -291,12 +291,12 @@ WORK = [
 ]
 
 # ---------- Legal pages (templates: have them reviewed by a lawyer) ----------
-LEGAL_UPDATED = "7 December 2026"
+LEGAL_UPDATED = "17 December 2026"
 PRIVACY = [
   ("Who we are", ["M_Cre8tive is a web design and digital marketing business run by Michael Adeyemi. In this policy, \"we\" and \"us\" mean M_Cre8tive. You can contact us at michael@mcre8tive.com or on WhatsApp at +234 813 334 4414."]),
   ("What we collect", ["When you fill in a form on this website, we collect the details you choose to give us: usually your name, email address, website address and your main goal. If you contact us by email or WhatsApp, we keep that conversation.", "Our hosting provider may also record basic technical information, such as your IP address and browser type, to keep the website secure and working."]),
   ("How we use it", ["We use your details only to reply to you, prepare your free audit or quote, deliver services you have asked for, and send invoices. We do not sell, rent or share your personal information with anyone for their own marketing."]),
-  ("Services we rely on", ["This website is hosted by Netlify, which also processes form submissions. If we add analytics or advertising tools later, such as Google Analytics, this policy will be updated to say so."]),
+  ("Services we rely on", ["This website is hosted by Netlify, which also processes form submissions.", "We use Google Analytics to understand how visitors find and use this website, such as which pages are viewed and whether the audit form is sent. Google Analytics uses cookies and collects information like your approximate location, device and browser. It does not give us your name or contact details. You can learn how Google uses this data at https://policies.google.com/technologies/partner-sites, and you can opt out with the Google Analytics opt-out browser add-on."]),
   ("How long we keep it", ["We keep enquiry details for up to 24 months, and client records for as long as needed for the work and for legal and tax purposes. You can ask us to delete your information at any time."]),
   ("Your rights", ["You can ask to see the personal information we hold about you, to correct it, or to delete it. Email michael@mcre8tive.com and we will reply within 30 days."]),
   ("Changes", ["We may update this policy from time to time. The date at the top shows when it last changed."]),
