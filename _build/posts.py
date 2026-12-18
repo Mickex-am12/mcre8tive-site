@@ -3,6 +3,98 @@
 
 POSTS = [
 {
+  "slug": "how-much-does-seo-cost",
+  "category": "SEO",
+  "date": "2026-12-18",
+  "read": "7 min read",
+  "title": "How Much Does SEO Cost for a Small Business?",
+  "seo_title": "How Much Does SEO Cost for a Small Business? | M_Cre8tive",
+  "meta": "Most SEO providers charge $500 to $2,000 a month, and $500 to $1,000 is the most common range. What the survey data shows and what each price buys.",
+  "summary": "Ongoing SEO for a small business typically costs $500 to $2,000 a month from a freelancer or small agency, and $500 to $1,000 a month is the most common range in industry surveys of SEO providers. One-off projects such as an audit or a site clean-up usually cost $500 to $5,000. Expect to wait a few weeks to several months for results, and be wary of anyone who guarantees rankings.",
+  "body": """
+<p>"How much should I be paying for SEO?" is a fair question, because quotes are all over the place. One company offers $99 a month, another asks for $3,000, and both promise to get you to the top of Google. The price depends on how competitive your market is, how much work your site needs and who does the work. Here is what the survey data actually shows, what each price level buys, and how to tell a fair quote from a poor one.</p>
+
+<h2>What small businesses actually pay for SEO</h2>
+<p>Two of the larger industry surveys give a useful picture. Ahrefs polled 439 SEO providers (published December 2023, updated 2024), and SE Ranking surveyed 260 agencies, most of them small teams of under 10 people.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Pricing model</th><th>What the surveys found</th></tr></thead>
+<tbody>
+<tr><td>Monthly retainer (most common)</td><td>Most common range $500 to $1,000 a month in both surveys. In SE Ranking's survey, 64% of agencies charge under $1,000 a month.</td></tr>
+<tr><td>Average monthly retainer by provider</td><td>Freelancers about $1,349, agencies about $3,209, consultancies about $3,250 (Ahrefs)</td></tr>
+<tr><td>Local SEO retainer</td><td>About $1,557 a month on average, versus about $3,474 for providers working on national or worldwide campaigns (Ahrefs)</td></tr>
+<tr><td>One-off project</td><td>66% of agencies charge $500 to $2,000 per project (SE Ranking). Ahrefs' most common project range was $2,501 to $5,000.</td></tr>
+<tr><td>Hourly</td><td>45% of agencies charge $50 to $100 an hour (SE Ranking)</td></tr>
+</tbody></table></div>
+<p>Where you are matters too. In SE Ranking's data, 22% of agencies in the US and Canada charge over $2,000 a month, compared with 9% in Europe (which includes the UK). Experience also shows up in the price: in Ahrefs' survey, providers with two years or less of experience averaged about $1,541 a month, while those with 5 to 10 years averaged about $3,648.</p>
+<p>A note on the numbers: these are averages across hundreds of providers, so they're a guide to the going rate, not a price list. SE Ranking notes its sample may not be large enough for statistical significance, and both surveys mostly reflect what providers charge rather than what every business pays.</p>
+
+<h2>What you get at each price level</h2>
+<h3>Under $300 a month</h3>
+<p>At this level there is very little skilled time in the budget. If an hourly rate of $50 to $100 is typical, $300 buys three to six hours a month. That can be enough for basic Google Business Profile updates and a short report, but not for writing new pages, fixing technical problems or earning links. Very cheap "packages" sold by email are where Google's own warnings apply most (more on that below).</p>
+<h3>$500 to $1,500 a month</h3>
+<p>This is the realistic range for most local service businesses: a plumber, dentist, salon, accountant or contractor competing in one town or region. A good provider at this level should handle your Google Business Profile, on-page fixes, a small number of new or improved service pages each month, local citations and a clear monthly report. If you're working through my <a href="/blog/local-seo-checklist/">local SEO checklist</a>, this is the kind of budget that gets it done steadily.</p>
+<h3>$1,500 to $5,000+ a month</h3>
+<p>This is for businesses competing nationally or online, in crowded markets, or with large sites. The extra money goes into more content, link building outreach, technical monitoring and strategy time. A local business rarely needs to start here.</p>
+<h3>One-off audit or project</h3>
+<p>If you want to do the work yourself, or you're not ready for a monthly commitment, a one-off audit is a sensible first step. A good audit gives you a prioritised list of what to fix and why. Google's own guidance says a good audit should come with realistic estimates of the improvement and the work involved.</p>
+
+<h2>Why SEO quotes vary so much</h2>
+<ul>
+<li><strong>Competition.</strong> Ranking for "roofer in a small town" takes far less work than "personal injury lawyer in Chicago".</li>
+<li><strong>The state of your website.</strong> A slow site with thin pages and technical errors needs fixing before ongoing work pays off.</li>
+<li><strong>Local or national.</strong> Ahrefs' data shows national and worldwide campaigns cost more than double local ones on average.</li>
+<li><strong>Who does the work.</strong> Freelancers tend to charge less than agencies because they have lower overheads, though you depend on one person.</li>
+<li><strong>What is included.</strong> Content writing and link building are the most time-consuming parts. A quote that includes four new pages a month isn't comparable with one that includes none.</li>
+</ul>
+
+<h2>What you can do yourself for free (or nearly)</h2>
+<p>Before paying anyone, cover the basics that cost nothing but time:</p>
+<ul>
+<li><strong>Set up Google Search Console.</strong> It's a free service from Google that shows which searches bring people to your site and flags problems Google finds.</li>
+<li><strong>Complete your Google Business Profile</strong> with the right primary category, services, hours and photos, and ask happy customers for reviews.</li>
+<li><strong>Give each main service its own page</strong> that says clearly what you do, where, and how to get in touch.</li>
+</ul>
+<p>Paid SEO tools are optional for a small business. For context, Semrush's entry-level SEO plan is listed at $139 a month when billed monthly. That's worth it for an agency managing many sites, but most local businesses get more from spending the same money on better content or a professional audit.</p>
+
+<h2>How long before SEO pays off?</h2>
+<p>Google's SEO Starter Guide says some changes "might take effect in a few hours, others could take several months," and suggests waiting a few weeks before judging whether a change helped. In practice, plan to give ongoing SEO at least a few months before deciding whether it's working, and judge it on enquiries and booked customers, not rankings alone. If you need leads this month, paid ads are the faster route; I compare the options in <a href="/blog/google-ads-vs-meta-ads/">Google Ads vs Meta Ads</a>.</p>
+
+<h2>Red flags when you're buying SEO</h2>
+<p>Google publishes guidance on hiring an SEO, and it's worth reading before you sign anything. The main warning signs it lists:</p>
+<ol>
+<li><strong>Guaranteed rankings.</strong> Google says plainly: "No one can guarantee a #1 ranking on Google."</li>
+<li><strong>A "special relationship" with Google</strong> or a promise of "priority submit". Neither exists.</li>
+<li><strong>Secrecy about what they'll change on your site.</strong> Deceptive tactics done in your name can get your site removed from Google's index, and it's your business that pays for it.</li>
+<li><strong>Cold emails</strong> offering SEO out of the blue. Google tells site owners to be wary of these.</li>
+<li><strong>Talk of submitting your site to thousands of search engines</strong> or link schemes.</li>
+</ol>
+<p>Google's guide also suggests good questions to ask: can they show examples of their work, do they follow Google Search Essentials, what results do they expect and in what timeframe, and how will they measure success. During an audit, only give an SEO read access to your Search Console, not full control.</p>
+<p>One newer point: some providers now sell "AEO" or "GEO" services for showing up in AI search. Google's hiring guide says to check that this kind of advice lines up with Google's official guidance on generative AI features, rather than taking it on trust.</p>
+
+<h2>How to budget for SEO</h2>
+<p>A simple way to set a budget is to work back from what a customer is worth. If an average job brings you $1,500 in profit and SEO at $750 a month brings in one extra customer a month, it has paid for itself twice over. If a customer is worth $100, you'd need many more enquiries to justify the same spend, and doing the basics yourself may make more sense.</p>
+<p>My own advice for most local service businesses: start with an audit, fix the biggest problems, then commit to a modest monthly plan for at least six months with clear reporting on enquiries. You can see what my SEO packages include on the <a href="/pricing/">pricing page</a>.</p>
+
+<h2>What to do next</h2>
+<p>If you're not sure whether your site needs SEO help, or which kind, start with a look at where you stand. <a href="/#audit">Get a free website audit</a> and I'll send you a short video showing what's holding your site back in Google and what I'd fix first, whether or not you hire me.</p>
+""",
+  "faqs": [
+    ("How much does SEO cost per month for a small business?", "Typically $500 to $2,000 a month, and $500 to $1,000 is the most common range in surveys of SEO providers by Ahrefs and SE Ranking. Agencies average more than freelancers, and national campaigns cost more than local ones."),
+    ("Is $500 a month enough for SEO?", "For a local service business in a moderately competitive area, $500 a month can cover steady, useful work such as Google Business Profile management, on-page fixes and some new content. In very competitive markets or for national rankings, it usually isn't enough."),
+    ("Can I do SEO myself instead of paying someone?", "Yes, the basics are free: set up Google Search Console, complete your Google Business Profile, collect reviews and give each service its own clear page. Many owners start this way and pay for an audit when they want a prioritised plan."),
+    ("How long does SEO take to work?", "Google says some changes can take effect in hours and others can take several months. Plan to give ongoing SEO a few months before judging it, and measure enquiries, not just rankings."),
+    ("Should I trust an SEO company that guarantees first place on Google?", "No. Google's own guidance says no one can guarantee a #1 ranking, and tells site owners to find someone else if an SEO makes that promise."),
+  ],
+  "sources": [
+    ("Ahrefs: SEO Pricing: How Much Does SEO Cost? 439 People Polled", "https://ahrefs.com/blog/seo-pricing/"),
+    ("SE Ranking: SEO pricing survey insights", "https://seranking.com/blog/seo-pricing/"),
+    ("Google Search Central: Do you need an SEO?", "https://developers.google.com/search/docs/fundamentals/do-i-need-seo"),
+    ("Google Search Central: SEO Starter Guide", "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"),
+    ("Google Search Console Help: About Search Console", "https://support.google.com/webmasters/answer/9128668"),
+    ("Semrush: SEO pricing plans", "https://www.semrush.com/pricing/seo/"),
+  ],
+},
+{
   "slug": "google-ads-vs-meta-ads",
   "category": "Paid Ads",
   "date": "2026-12-14",
