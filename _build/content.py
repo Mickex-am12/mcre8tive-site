@@ -39,7 +39,7 @@ SERVICES = [
     {"name": "Premium", "price": "$4,500", "desc": "Advanced sites, online stores and custom builds.", "items": ["15+ pages or online store", "Custom features and integrations", "Copywriting included", "Advanced SEO and speed tuning", "Unlimited revisions during design", "60 days of support after launch"]},
   ],
   "faqs": [
-    ("How long does a website take?", "Most Starter sites take 2-3 weeks and Growth sites 4-6 weeks, depending on how quickly content and feedback come in."),
+    ("How long does a website take?", "Most Starter sites take 2-3 weeks and Growth sites 4-6 weeks, depending on how quickly content and feedback come in. The exception is the December Client-Ready Website Sprint, a 7-day build with your first design draft by Day 4 (see the Sprint page)."),
     ("Which platform should I choose?", "Squarespace is great if you want to edit things yourself with minimal upkeep. WordPress suits content-heavy sites and advanced SEO. Shopify is best for online stores. I'll recommend the right fit on our call."),
     ("Do you write the content?", "Copywriting is included in the Premium package and available as an add-on for Starter and Growth. I can also polish content you've written."),
     ("Can you redesign my existing website?", "Yes. I'll audit your current site, keep what works, fix what doesn't, and set up redirects so you don't lose your Google rankings."),
@@ -258,6 +258,7 @@ PRICING_PAGE = {
     ("Which payment methods do you accept?", "Bank transfer, card and PayPal. Upwork contracts are also available."),
     ("Do you offer discounts for bundles?", "Yes. Combine a new website with a monthly SEO or ads plan and save 10% on the monthly fee for the first 3 months."),
     ("Can I cancel a monthly plan?", "Yes, with 30 days' notice after any minimum term listed on the package."),
+    ("What is the December Client-Ready Website Sprint?", "A limited December offer: a 5-page Squarespace website plus your email sign-up and a free 3-email welcome sequence, built in 7 days for $997 (normally $1,800). It has its own guarantee and revision terms, explained on the Sprint page. The standard packages above are unchanged."),
   ],
 }
 
@@ -291,7 +292,7 @@ WORK = [
 ]
 
 # ---------- Legal pages (templates: have them reviewed by a lawyer) ----------
-LEGAL_UPDATED = "17 December 2026"
+LEGAL_UPDATED = "21 December 2026"
 PRIVACY = [
   ("Who we are", ["M_Cre8tive is a web design and digital marketing business run by Michael Adeyemi. In this policy, \"we\" and \"us\" mean M_Cre8tive. You can contact us at michael@mcre8tive.com or on WhatsApp at +234 813 334 4414."]),
   ("What we collect", ["When you fill in a form on this website, we collect the details you choose to give us: usually your name, email address, website address and your main goal. If you contact us by email or WhatsApp, we keep that conversation.", "Our hosting provider may also record basic technical information, such as your IP address and browser type, to keep the website secure and working."]),
@@ -306,7 +307,8 @@ TERMS = [
   ("Quotes and prices", ["Prices on this website are starting prices. Before work begins, we send a written quote for the agreed scope. Work outside that scope is quoted separately before we do it. Prices are in US dollars unless the quote says otherwise."]),
   ("Payments", ["Websites and one-time projects: a 50% deposit is due before work starts and the balance is due before launch. Monthly services are billed at the start of each month. Advertising spend is paid by you directly to the ad platform and is not part of our fee."]),
   ("Your responsibilities", ["You agree to provide content, feedback and access we need in good time, and you confirm you have the right to use any text, images, logos or other material you give us. Delays in providing these can move project timelines."]),
-  ("Revisions", ["Each package includes the number of revision rounds stated in your quote. Extra revisions are charged at our standard hourly rate, which we will confirm before starting."]),
+  ("Revisions", ["Each package includes the number of revision rounds stated in your quote. Extra revisions are charged at our standard hourly rate, which we will confirm before starting. The December Client-Ready Website Sprint is the exception: it includes unlimited design revisions until you approve the design, as set out below."]),
+  ("December Client-Ready Website Sprint", ["The Sprint is a limited offer of 3 projects at $997 (normally $1,800), payable in 2 instalments of $498.50: the first to start, the second before launch. To get the December price, book and pay the first instalment by 31 December 2026.", "Day 1 is the day we have received your first payment and your content (logo, text, photos and any account access). Your first design draft is delivered by Day 4. If it is late through our fault, the email setup (sign-up form and welcome sequence) is free. Time spent waiting for your content or feedback pauses the count.", "Design revisions (changes to layout, colours, fonts and the look of the pages) are unlimited until you approve the design. New pages, new features, copywriting, and content changes after approval are quoted separately. The Sprint covers up to 5 pages. Squarespace, domain and email platform fees are paid by you directly."]),
   ("Ownership", ["Once you have paid in full, you own the final website design, content we created for you and your accounts. Until full payment, we keep ownership of the work. We may show the finished work in our portfolio unless you ask us not to."]),
   ("Minimum terms and cancellation", ["Monthly plans have the minimum term stated on the package (for example 3 months for SEO). After that, either side can cancel with 30 days' written notice. Deposits are non-refundable once work has started."]),
   ("Results", ["We work hard to improve your rankings, leads and sales, but search engines and ad platforms are controlled by third parties, so we cannot guarantee specific positions or results."]),
@@ -336,7 +338,43 @@ HOME_FAQS = [
   ("What does M_Cre8tive do?", "M_Cre8tive designs websites and runs SEO, Google Ads, Meta Ads, email marketing, AI automation and social media for small and growing businesses."),
   ("How much does a website cost?", "Website design starts at $1,200 for a 5-page site, $2,500 for a 10-page lead-generation site and $4,500 for premium builds and online stores. You get a fixed quote before work starts."),
   ("Which platforms do you build on?", "WordPress, Squarespace, Shopify and custom-coded websites. Michael has more than five years of Squarespace experience and holds five Squarespace certifications."),
-  ("How long does a website take?", "Most 5-page websites launch in 2-3 weeks, and 10-page sites in 4-6 weeks, depending on how quickly content and feedback come in."),
+  ("How long does a website take?", "Most 5-page websites launch in 2-3 weeks, and 10-page sites in 4-6 weeks, depending on how quickly content and feedback come in. The exception is the December Client-Ready Website Sprint, a 7-day build with your first design draft by Day 4 (see the Sprint page)."),
   ("Do you work with clients outside Nigeria?", "Yes. Most clients are in the United States, the United Kingdom and Canada. All work is done remotely, in English or Spanish."),
   ("What is the free website audit?", "A personal video review of your website covering what is costing you leads, what to fix first and how to rank higher on Google. It is free, has no obligation and is delivered within 48 hours."),
 ]
+
+
+# ---------- December offer (/sprint/) ----------
+SPRINT = {
+  "title": "Client-Ready Website Sprint | $997 December Offer | M_Cre8tive",
+  "meta": "A done-for-you 5-page Squarespace website with email sign-up and a free welcome sequence, built in 7 days. $997 until 31 December. First draft by Day 4 or email setup free.",
+  "eyebrow": "December offer · 3 slots",
+  "h1": "The Client-Ready Website Sprint: <span class='hl'>live in 7 days</span>",
+  "sub": "A done-for-you Squarespace website with one clear message, one offer and one next step, plus email sign-up connected so leads don't slip through. Only 3 projects, at $997 until 31 December.",
+  "glance_q": "What is the Client-Ready Website Sprint?",
+  "glance_a": "A 7-day done-for-you build of a 5-page Squarespace website with your email sign-up connected and a free 3-email welcome sequence. The December price is $997 (normally $1,800), payable in 2 instalments of $498.50. Your first design draft arrives by Day 4, or your email setup is free.",
+  "included": [
+    "A done-for-you 5-page Squarespace website, built in 7 days",
+    "A clear homepage message, offer and one next step",
+    "Mobile-responsive design with basic on-page SEO",
+    "A search- and AI-friendly page structure",
+    "Contact form and email sign-up connected to your email platform",
+    "Bonus: a free 3-email welcome sequence",
+    "Unlimited design revisions until you approve",
+  ],
+  "steps": [
+    ("Day 1: Kick-off", "You pay the first instalment and send your logo, text, photos and any access I need. We agree the one message and one next step for the homepage."),
+    ("Day 4: First draft", "Your first design draft arrives by Day 4. If it is late through my fault, your email setup is free."),
+    ("Days 4-6: Revise", "Send your feedback in short, clear review points. Design revisions are unlimited until you approve."),
+    ("Day 7: Launch", "After approval and the second instalment, we go live with your email sign-up connected."),
+  ],
+  "faqs": [
+    ("What does the Sprint cost?", "$997 for the December offer, normally $1,800. You can pay in 2 instalments of $498.50: the first to start and the second before launch."),
+    ("What is the guarantee?", "Your first design draft arrives by Day 4, or your email setup is free. Design revisions are unlimited until you approve."),
+    ("When does the 7-day clock start?", "On Day 1, the day I have your first payment and your content (logo, text, photos and any access). Time spent waiting for your content or feedback pauses the count."),
+    ("What counts as a design revision?", "Changes to the layout, colours, fonts and look of the pages. New pages, new features, copywriting and content changes after you have approved the design are quoted separately."),
+    ("What is not included?", "More than 5 pages, online stores, copywriting, and platform costs such as your Squarespace plan, domain and email platform, which you pay directly."),
+    ("Why does the offer end on 31 December?", "I only take 3 Sprint projects so each one gets full attention. To get the December price, book and pay the first instalment by 31 December 2026."),
+    ("How do I book a slot?", "Request a free audit using the form below, or email michael@mcre8tive.com and mention the Sprint. I'll confirm whether a slot is free and send a written quote."),
+  ],
+}

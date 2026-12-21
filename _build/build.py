@@ -5,7 +5,7 @@ import json, os, html, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from posts import POSTS
 POSTS = sorted(POSTS, key=lambda p: p["date"], reverse=True)
-from content import SERVICES, PRICING_PAGE, OVERVIEW, WORK, PRIVACY, TERMS, LEGAL_UPDATED, ABOUT, HOME_FAQS
+from content import SPRINT, SERVICES, PRICING_PAGE, OVERVIEW, WORK, PRIVACY, TERMS, LEGAL_UPDATED, ABOUT, HOME_FAQS
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://mcre8tive.com"
@@ -217,6 +217,7 @@ def service_page(s):
 
 <section class="glance-wrap"><div class="wrap"><div class="glance"><h2>{e(s["glance_q"])}</h2><p>{e(s["glance_a"])}</p><a class="link-arrow" href="#packages">Compare packages →</a></div></div></section>
 
+{SPRINT_BANNER if s["slug"] == "web-design" else ""}
 <section class="section"><div class="wrap">
 <h2 class="h2 center" style="margin-bottom:40px">{e(s["pains_title"])}</h2>
 <div class="grid g3">{pains}</div>
@@ -280,6 +281,50 @@ def overview_page():
 '''
     write(path, head(o["title"], o["meta"], path, [faq_schema(o["faqs"]), crumb_schema(items)]) + HEADER + body + FOOTER)
 
+SPRINT_BANNER = '''<section class="glance-wrap"><div class="wrap"><div class="glance"><h2>December offer: the Client-Ready Website Sprint</h2><p>A done-for-you 5-page Squarespace website with email sign-up and a free welcome sequence, built in 7 days for $997 (normally $1,800). First draft by Day 4 or your email setup is free. 3 slots, until 31 December.</p><a class="link-arrow" href="/sprint/">See the Sprint →</a></div></div></section>
+'''
+
+def sprint_page():
+    s = SPRINT; path = "/sprint/"; items = [("Client-Ready Website Sprint", path)]
+    inc = "".join(f"<li>{e(x)}</li>" for x in s["included"])
+    steps = "".join(f'<div class="card step"><div class="step-num">{i+1}</div><h3>{e(t)}</h3><p>{e(d)}</p></div>' for i, (t, d) in enumerate(s["steps"]))
+    offer_schema = {"@context": "https://schema.org", "@type": "Service", "name": "Client-Ready Website Sprint", "description": s["meta"],
+        "provider": {"@id": SITE + "/#org"}, "areaServed": "Worldwide",
+        "offers": {"@type": "Offer", "price": "997", "priceCurrency": "USD", "priceValidUntil": "2026-12-31", "availability": "https://schema.org/LimitedAvailability", "url": SITE + path}}
+    body = f'''<main id="main">
+<section class="page-hero"><div class="wrap">
+{crumbs(items)}
+<div class="pill">{e(s["eyebrow"])}</div>
+<h1>{s["h1"]}</h1>
+<p class="hero-sub">{e(s["sub"])}</p>
+<div class="hero-ctas"><a class="btn btn-lg" href="#audit">Book a Sprint slot</a><a class="ghost" href="#how">See how it works →</a></div>
+</div></section>
+
+<section class="glance-wrap"><div class="wrap"><div class="glance"><h2>{e(s["glance_q"])}</h2><p>{e(s["glance_a"])}</p></div></div></section>
+
+<section class="section section-soft"><div class="wrap split">
+<div><div class="eyebrow">What you get</div><h2 class="h2">$997 instead of $1,800</h2><p class="lead">Normal price $1,800. December price $997, or 2 instalments of $498.50. The price ends on 31 December and I only take 3 projects.</p></div>
+<ul class="checklist">{inc}</ul>
+</div></section>
+
+<section class="section" id="how"><div class="wrap">
+<h2 class="h2 center" style="margin-bottom:48px">How the 7 days work</h2>
+<div class="grid g4">{steps}</div>
+</div></section>
+
+<section class="section section-soft"><div class="wrap">
+<div class="glance"><h2>My promise</h2><p>Your first design draft arrives by Day 4, or your email setup is free. Design revisions are unlimited until you approve. <a href="/terms/">Full Sprint terms</a>.</p></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+<h2 class="h2 center" style="margin-bottom:40px">Sprint questions</h2>
+{faq_html(s["faqs"])}
+</div></section>
+{CTA.format(title="Want one of the 3 slots?", text="Send your details and I'll confirm whether a slot is free, then send a written quote. The December price ends on 31 December.", button="Book my Sprint slot", page="Sprint")}
+</main>
+'''
+    write(path, head(s["title"], s["meta"], path, [graph(offer_schema), faq_schema(s["faqs"]), crumb_schema(items)]) + HEADER + body + FOOTER)
+
 def pricing_page():
     p = PRICING_PAGE; path = "/pricing/"; items = [("Pricing", path)]
     nav = "".join(f'<a class="chip" href="#{s["slug"]}">{e(s["name"])}</a>' for s in SERVICES)
@@ -293,6 +338,7 @@ def pricing_page():
 <p class="hero-sub">{e(p["sub"])}</p>
 <div class="related" style="justify-content:flex-start;margin-top:28px">{nav}</div>
 </div></section>
+{SPRINT_BANNER}
 <section class="section section-soft"><div class="wrap">
 {groups}
 <p class="price-note">{e(p["note"])}</p>
@@ -420,7 +466,7 @@ def blog_pages():
 
 def sitemap():
     latest = POSTS[0]["date"] if POSTS else "2026-12-07"
-    urls = [(u, "2026-12-07") for u in ["/", "/about/", "/services/", "/pricing/", "/work/"]] + [("/blog/", latest)] + [(f"/blog/{p['slug']}/", p["date"]) for p in POSTS] + [(u, "2026-12-07") for u in ["/privacy/", "/terms/"]] + [(f"/services/{s['slug']}/", "2026-12-07") for s in SERVICES]
+    urls = [(u, "2026-12-07") for u in ["/", "/about/", "/services/", "/pricing/", "/sprint/", "/work/"]] + [("/blog/", latest)] + [(f"/blog/{p['slug']}/", p["date"]) for p in POSTS] + [(u, "2026-12-07") for u in ["/privacy/", "/terms/"]] + [(f"/services/{s['slug']}/", "2026-12-07") for s in SERVICES]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
         "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(xml); print("wrote sitemap.xml")
@@ -438,7 +484,7 @@ def home_and_llms():
 
 if __name__ == "__main__":
     for s in SERVICES: service_page(s)
-    overview_page(); pricing_page(); work_page()
+    overview_page(); pricing_page(); sprint_page(); work_page()
     about_page()
     blog_pages()
     legal_page("/privacy/", "Privacy Policy | M_Cre8tive", "Privacy Policy", PRIVACY, "How M_Cre8tive collects, uses and protects your personal information.")
