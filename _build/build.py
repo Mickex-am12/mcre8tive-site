@@ -21,10 +21,10 @@ e = html.escape
 ORG = {"@type": "ProfessionalService", "@id": SITE + "/#org", "name": "M_Cre8tive", "alternateName": ["mcre8tive", "M Cre8tive", "Mcre8tive"],
   "url": SITE + "/", "logo": SITE + "/assets/img/icon-512.png", "image": SITE + "/assets/img/og-image.jpg",
   "email": "michael@mcre8tive.com", "telephone": "+2348133344414", "priceRange": "$$", "areaServed": "Worldwide",
-  "knowsLanguage": ["en", "es"], "founder": {"@id": SITE + "/about/#michael"}, "sameAs": ["https://www.upwork.com/freelancers/~01d6bae614075f5ee3", "https://www.linkedin.com/company/mcre8tive/", "https://www.linkedin.com/in/michael-adeyemi-5896423b3/", "https://www.instagram.com/mcre8tive_/", "https://web.facebook.com/adeyemi.michealoluwaseun.3"]}
+  "knowsLanguage": ["en", "es", "fr", "de", "yo"], "address": {"@type": "PostalAddress", "streetAddress": "FUTA South Gate, beside Deeper Life Campus Fellowship", "addressLocality": "Akure", "addressRegion": "Ondo", "addressCountry": "NG"}, "founder": {"@id": SITE + "/about/#michael"}, "sameAs": ["https://www.upwork.com/freelancers/~01d6bae614075f5ee3", "https://www.linkedin.com/company/mcre8tive/", "https://www.linkedin.com/in/michael-adeyemi-5896423b3/", "https://www.instagram.com/mcre8tive_/", "https://web.facebook.com/adeyemi.michealoluwaseun.3"]}
 PERSON = {"@type": "Person", "@id": SITE + "/about/#michael", "name": "Michael Adeyemi", "jobTitle": "Web Designer & Digital Marketer",
   "worksFor": {"@id": SITE + "/#org"}, "url": SITE + "/about/", "image": SITE + "/assets/img/michael-portrait.webp",
-  "knowsLanguage": ["English", "Spanish"], "sameAs": ["https://www.upwork.com/freelancers/~01d6bae614075f5ee3", "https://www.linkedin.com/in/michael-adeyemi-5896423b3/", "https://www.instagram.com/mcre8tive_/", "https://web.facebook.com/adeyemi.michealoluwaseun.3"],
+  "knowsLanguage": ["English", "Spanish", "French", "German", "Yoruba"], "alumniOf": {"@type": "CollegeOrUniversity", "name": "Federal University of Technology Akure"}, "sameAs": ["https://www.upwork.com/freelancers/~01d6bae614075f5ee3", "https://www.linkedin.com/in/michael-adeyemi-5896423b3/", "https://www.instagram.com/mcre8tive_/", "https://web.facebook.com/adeyemi.michealoluwaseun.3"],
   "knowsAbout": ["Web design", "Squarespace", "WordPress", "Shopify", "Search engine optimization", "Google Ads", "Meta Ads", "Email marketing", "Marketing automation", "Social media marketing"],
   "hasCredential": [{"@type": "EducationalOccupationalCredential", "name": n} for n in ABOUT["certs"]]}
 

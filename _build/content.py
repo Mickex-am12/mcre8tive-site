@@ -241,7 +241,7 @@ OVERVIEW = {
   "faqs": [
     ("Do I have to use more than one service?", "Not at all. Many clients start with one service, often a website or SEO, and add others as they grow."),
     ("Who will I work with?", "You work directly with me, Michael. No account managers or hand-offs."),
-    ("Where are your clients based?", "I work with businesses worldwide, mainly in the US, UK and Canada, in English or Spanish."),
+    ("Where are your clients based?", "I work with businesses worldwide, mainly in the US, UK and Canada. I work in English and Spanish, and also speak conversational French and German."),
     ("How do we start?", "Request a free audit or book a call. I'll review your current marketing and recommend the best next step."),
   ],
 }
@@ -323,14 +323,14 @@ ABOUT = {
   "intro": "M_Cre8tive is the web design and digital marketing studio of Michael Adeyemi. For more than five years, Michael has designed and built websites, and run the SEO and paid ads that bring them customers, for small and growing businesses worldwide.",
   "story": [
     "Michael started as a Squarespace specialist and grew into a full-service partner: today he designs and builds on Squarespace, WordPress, Shopify and custom code, and runs SEO, Google Ads, Meta Ads, email marketing and AI automation for his clients.",
-    "Clients work with him directly, not with an account manager, in English or Spanish. He is based in Nigeria and works with businesses in the United States, the United Kingdom, Canada and beyond.",
-    "On Upwork, Michael holds the Top Rated Plus badge, has completed 51 jobs and has a 93% Job Success Score.",
+    "Clients work with him directly, not with an account manager. He is a native English speaker who also speaks Spanish, French, German and Yoruba conversationally. He is based in Akure, Ondo State, Nigeria and works with businesses in the United States, the United Kingdom, Canada and beyond.",
+    "Michael has built more than 100 Squarespace websites. On Upwork he holds the Top Rated Plus badge and a verified identity, has completed 51 jobs, earned over $20K and kept a 93% Job Success Score across 30 client reviews.", "He holds a Bachelor of Engineering in Civil Engineering from the Federal University of Technology Akure (FUTA), and five Squarespace design, SEO and e-commerce certifications.",
   ],
   "certs": ["Squarespace Website Design & Development Professional", "Advanced Squarespace SEO & Performance Optimization", "Squarespace Website Redesign & Customization Specialist", "Squarespace E-Commerce & Online Store Development", "Certified Squarespace Website Design & SEO Specialist"],
   "faqs": [
     ("Who runs M_Cre8tive?", "M_Cre8tive is run by Michael Adeyemi, a web designer, developer and digital marketer with more than five years of experience."),
-    ("Where is M_Cre8tive based?", "Michael is based in Nigeria and works remotely with clients worldwide, mainly in the US, UK and Canada."),
-    ("Which languages do you work in?", "English and Spanish."),
+    ("Where is M_Cre8tive based?", "Michael's office is at FUTA South Gate, Akure, Ondo State, Nigeria. He works remotely with clients worldwide, mainly in the US, UK and Canada."),
+    ("Which languages do you work in?", "English (native) and Spanish. Michael also speaks conversational French, German and Yoruba."),
     ("How do I start a project?", "Request a free website audit or message Michael on WhatsApp. You will get a reply within one business day."),
   ],
 }
