@@ -26,7 +26,7 @@ PERSON = {"@type": "Person", "@id": SITE + "/about/#michael", "name": "Michael A
   "worksFor": {"@id": SITE + "/#org"}, "url": SITE + "/about/", "image": SITE + "/assets/img/michael-portrait.webp",
   "knowsLanguage": ["English", "Spanish", "French", "German", "Yoruba"], "alumniOf": {"@type": "CollegeOrUniversity", "name": "Federal University of Technology Akure"}, "sameAs": ["https://www.upwork.com/freelancers/~01d6bae614075f5ee3", "https://www.linkedin.com/in/michael-adeyemi-5896423b3/", "https://www.instagram.com/mcre8tive_/", "https://web.facebook.com/adeyemi.michealoluwaseun.3"],
   "knowsAbout": ["Web design", "Squarespace", "WordPress", "Shopify", "Search engine optimization", "Google Ads", "Meta Ads", "Email marketing", "Marketing automation", "Social media marketing"],
-  "hasCredential": [{"@type": "EducationalOccupationalCredential", "name": n} for n in ABOUT["certs"]]}
+  "award": "Squarespace Gold Partner", "hasCredential": [{"@type": "EducationalOccupationalCredential", "name": n} for n in ABOUT["certs"]]}
 
 def graph(*nodes):
     return {"@context": "https://schema.org", "@graph": [ORG, PERSON] + list(nodes)}
@@ -403,11 +403,12 @@ def about_page():
 <section class="section"><div class="wrap split">
 <div><img class="about-hero-img" src="/assets/img/michael-standing.webp" alt="Michael Adeyemi, founder of M_Cre8tive" width="1100" height="1375" loading="lazy"></div>
 <div><div class="eyebrow">My story</div><h2 class="h2">One partner for your website and marketing</h2>{story}
-<div class="facts"><div class="fact"><b>5+ years</b><span>building websites</span></div><div class="fact"><b>Top Rated Plus</b><span>on Upwork</span></div><div class="fact"><b>51 jobs</b><span>completed on Upwork</span></div><div class="fact"><b>93%</b><span>Job Success Score</span></div></div>
+<div class="gold-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg> Squarespace Gold Partner</div>
+<div class="facts"><div class="fact"><b>100+</b><span>websites built</span></div><div class="fact"><b>Top Rated Plus</b><span>on Upwork</span></div><div class="fact"><b>51 jobs</b><span>completed on Upwork</span></div><div class="fact"><b>93%</b><span>Job Success Score</span></div></div>
 <p style="margin-top:20px"><a class="link-arrow" href="https://www.upwork.com/freelancers/~01d6bae614075f5ee3" target="_blank" rel="noopener">View my Upwork profile and reviews →</a></p></div>
 </div></section>
 <section class="section section-soft"><div class="wrap split">
-<div><div class="eyebrow">Credentials</div><h2 class="h2">Squarespace certifications</h2><p class="lead">Certifications listed on my Upwork profile.</p></div>
+<div><div class="eyebrow">Credentials</div><h2 class="h2">Squarespace Gold Partner, five certifications</h2><p class="lead">Michael is a Squarespace Gold Partner. These are the certifications listed on his Upwork profile.</p></div>
 <ul class="cert-list">{certs}</ul>
 </div></section>
 <section class="section"><div class="wrap">

@@ -417,3 +417,7 @@ a.card:hover .icon-box{transform:rotate(-8deg) scale(1.08);background:#D6E5FD}
   .footer-brand{grid-column:1/-1}
   .footer-bottom{padding:24px 24px 96px;flex-direction:column;gap:8px}
 }
+
+.gold-badge{display:inline-flex;align-items:center;gap:8px;margin:22px 0 4px;padding:9px 16px;border-radius:999px;background:linear-gradient(135deg,#FFF6DB,#F6E3A8);border:1px solid #D9B44A;color:#6B4E00;font-weight:700;font-size:15px}
+.up-badges .up-gold{background:linear-gradient(135deg,#FFF6DB,#F6E3A8);border-color:#D9B44A;color:#6B4E00}
+.up-badges .up-gold b{color:#6B4E00}
