@@ -3,6 +3,119 @@
 
 POSTS = [
 {
+  "slug": "website-visitors-no-enquiries",
+  "category": "Web Design",
+  "date": "2026-12-23",
+  "read": "7 min read",
+  "title": "Why Your Website Gets Visitors but No Enquiries (and How to Fix It)",
+  "seo_title": "Website Visitors but No Enquiries? Fix It | M_Cre8tive",
+  "meta": "Traffic but no enquiries usually means the wrong visitors, an unclear first screen, a weak call to action or a hard form. How to find which one and fix it.",
+  "summary": "When a website gets visitors but no enquiries, the cause is usually one of five things: the traffic is the wrong kind, the first screen doesn't say clearly what you do and for whom, there's no obvious next step, the page gives people too little reason to trust you, or the form is hard to use. Start by checking where visitors come from and how far they get, using Google Search Console and Google Analytics. Then fix the step where most people drop off before spending anything on more traffic.",
+  "body": """
+<p>It's one of the most common things small business owners tell me: "People are visiting the site, but nobody gets in touch." It's frustrating, because the traffic suggests your marketing is working and yet the phone stays quiet. The good news is that the problem can almost always be traced to a specific step, and most of the fixes cost time rather than money. Here's how to work out where visitors are dropping off, and what to do about each cause.</p>
+
+<h2>First, check the numbers are what you think</h2>
+<p>Before changing anything, make sure you're measuring the right things. Two free Google tools cover most of it.</p>
+<ul>
+<li><strong>Google Search Console</strong> shows how people find you in Google Search. Its Performance report lists clicks (the times someone clicked through to your site from Google), impressions (the times your site appeared in results) and the search queries behind them.</li>
+<li><strong>Google Analytics 4 (GA4)</strong> shows what people do once they arrive. Google's own lead-generation guide suggests tracking four steps: visits, form views, form starts and form submissions. GA4 can collect <code>form_start</code> and <code>form_submit</code> events automatically through its "form interactions" enhanced measurement setting.</li>
+</ul>
+<p>Two practical tips. First, mark your form submission (or a "thank you" page view) as a <strong>key event</strong> in GA4, under Admin, then Key events, so enquiries show up clearly in your reports. Second, check that the tracking actually fires: submit a test enquiry and look for it. In my experience, automatic form tracking doesn't work with every form builder, so a dedicated thank-you page is often the more reliable signal.</p>
+<p>Also remember that not every enquiry comes through a form. If people can tap your phone number or open WhatsApp from the site, ask new customers how they found you. A site that "gets no enquiries" sometimes gets several by phone that nobody is counting.</p>
+
+<h2>The five usual causes, and where to look for each</h2>
+<p>Once you can see the journey, the step where people disappear tells you what to fix.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Where visitors drop off</th><th>Likely cause</th><th>Where to check</th></tr></thead>
+<tbody>
+<tr><td>They arrive and leave almost straight away</td><td>Wrong traffic, or an unclear first screen</td><td>Search Console queries; GA4 landing pages and engagement</td></tr>
+<tr><td>They browse but never reach the contact page or form</td><td>No clear next step</td><td>GA4 funnel: visits to form views</td></tr>
+<tr><td>They reach the contact page but don't start the form</td><td>Not enough trust, or the form looks like hard work</td><td>GA4 funnel: form views to form starts</td></tr>
+<tr><td>They start the form but don't send it</td><td>Too many fields, errors or a broken form</td><td>GA4 funnel: form starts to form submits</td></tr>
+</tbody></table></div>
+
+<h3>1. The traffic is the wrong kind</h3>
+<p>Not all visitors are potential customers. Open the Search Console Performance report and look at the queries that bring people in. If a plumber's site gets most of its clicks from a blog post about the history of plumbing, or from searches in a different country, the visitor numbers look healthy but almost none of those people can hire you.</p>
+<p>The same applies to paid ads and social media. Broad targeting can bring cheap clicks from people who were never going to buy. Check in GA4 which channels and landing pages produce enquiries, not just visits, and move your effort towards those. If local search is your main source, my <a href="/blog/local-seo-checklist/">local SEO checklist</a> covers how to attract people searching in your area.</p>
+
+<h3>2. The first screen doesn't explain what you do</h3>
+<p>People decide very quickly whether a page is worth their time. Nielsen Norman Group, summarising Microsoft Research analysis of over 2 billion page visits, found the first 10 seconds are when visitors are most likely to leave, and its advice is to communicate your value proposition within those 10 seconds. The average page visit in that research lasted a little under a minute.</p>
+<p>So the top of your homepage and service pages has to answer three questions straight away:</p>
+<ol>
+<li><strong>What do you do?</strong> "Emergency boiler repair in Leeds" beats "Excellence in home solutions".</li>
+<li><strong>Is it for someone like me?</strong> Mention your area, your type of customer, or both.</li>
+<li><strong>What should I do next?</strong> One clear button, such as "Get a free quote" or "Book a call".</li>
+</ol>
+<p>Read your own first screen on your phone, as a stranger would. If a sliding banner, a vague slogan or a large stock photo is all someone sees before scrolling, that's very likely where you're losing them.</p>
+
+<h3>3. There's no obvious next step</h3>
+<p>Many small business sites make visitors hunt for the contact details. The phone number sits in tiny text in the footer, the only call to action is a "Contact" link in the menu, or there are five different buttons competing for attention.</p>
+<ul>
+<li>Give every important page one main call to action, and repeat it after key sections and at the bottom of the page.</li>
+<li>Make your phone number tappable on mobile, and show it near the top if phone calls are how most customers prefer to reach you.</li>
+<li>Use button text that says what happens: "Get my free quote" tells people more than "Submit" or "Learn more".</li>
+<li>Put a short enquiry form on your main service pages, not only on a separate contact page.</li>
+</ul>
+
+<h3>4. Visitors don't trust you enough yet</h3>
+<p>Getting in touch with a business you've never heard of feels like a risk. If your site gives people nothing to go on, many will go back to Google and call a competitor whose site does. Things that help:</p>
+<ul>
+<li><strong>Real reviews</strong>, ideally linked to or pulled from your Google Business Profile, with names where customers have agreed.</li>
+<li><strong>Photos of your actual work and team</strong> rather than stock images.</li>
+<li><strong>A clear idea of price</strong>, even "projects usually start from…" or what affects the cost. Many owners worry this scares people off, but a vague answer to the most common question often stops people asking at all.</li>
+<li><strong>Proof you're real and local</strong>: a business address or service area, years trading, accreditations and a named person behind the business.</li>
+</ul>
+<p>Also make the content easy to scan. Nielsen Norman Group's eyetracking research shows that when a page is a wall of plain text, people skim it in an F-shaped pattern and miss what's lower down or on the right. Its advice: put the most important points in the first two paragraphs, use clear subheadings that start with the key words, and break details into bullet points.</p>
+
+<h3>5. The form is hard work, or broken</h3>
+<p>If GA4 shows plenty of form starts but few submissions, the form is the problem. Google's lead-generation guidance makes the same point: a low share of people submitting after starting can point to too many required questions or errors.</p>
+<p>For a sense of scale, Baymard Institute's checkout research found the average online store checkout had 11.3 form fields in 2024, but most sites need only 8. That's for buying online, where people expect to share delivery details. An enquiry form for a service business usually needs far fewer: name, a way to reply (email or phone), and a short message, plus perhaps one question that helps you qualify the lead, such as postcode or type of job.</p>
+<p>While you're there, test it properly:</p>
+<ul>
+<li>Fill it in on your own phone. Check the keyboard switches to numbers for phone fields and that error messages are clear.</li>
+<li>Make sure submissions arrive, and don't land in a spam folder. A form that quietly stopped sending months ago is more common than you'd think.</li>
+<li>Remove CAPTCHA puzzles if your form tool offers a less intrusive spam filter.</li>
+<li>Show a clear confirmation and say when you'll reply.</li>
+</ul>
+
+<h2>Don't forget speed and mobile</h2>
+<p>A slow or clunky mobile page makes every one of the problems above worse. Run your key pages through Google's free PageSpeed Insights. Where enough real visitors have used your site, it shows field data from Chrome users over the previous 28 days, alongside a lab test that simulates a mid-range phone. Google's Core Web Vitals give "good" targets for real visitors: the main content should load within 2.5 seconds (Largest Contentful Paint), the page should respond to taps within 200 milliseconds (Interaction to Next Paint), and layout shift should stay at 0.1 or below. The most common fixes on small business sites are oversized images, too many plugins or third-party scripts, and heavy sliders or videos at the top of the page.</p>
+
+<h2>Fix in this order</h2>
+<ol>
+<li>Set up tracking so you can see visits, form views, form starts and submissions.</li>
+<li>Test your form and contact options to rule out anything broken.</li>
+<li>Rewrite the first screen of your homepage and main service pages.</li>
+<li>Add one clear call to action per page and a short form on service pages.</li>
+<li>Add reviews, real photos and pricing guidance.</li>
+<li>Check what traffic you're attracting, and only then spend more on ads or SEO.</li>
+</ol>
+<p>Change one or two things at a time, and give each change a few weeks before judging it, so you can tell what actually helped. If your site needs more than a tidy-up, my <a href="/services/web-design/">web design service</a> is built around turning visitors into enquiries.</p>
+
+<h2>What to do next</h2>
+<p>If you'd like a second pair of eyes, <a href="/#audit">get a free website audit</a>. I'll record a short video walking through your site the way a new customer would, showing where you're likely losing enquiries and what I'd fix first, whether or not you hire me.</p>
+""",
+  "faqs": [
+    ("Why does my website get traffic but no leads?", "Usually because the traffic isn't the right audience, the page doesn't quickly explain what you do, there's no clear call to action, visitors don't see enough reasons to trust you, or the contact form is hard to use or broken. Tracking each step in Google Analytics shows which one applies."),
+    ("How do I track enquiries from my website?", "In Google Analytics 4, track form submissions with the form_submit event or a thank-you page view, and mark it as a key event under Admin, then Key events. Test it with a real submission, and ask callers how they found you, since phone enquiries aren't counted automatically."),
+    ("How many fields should a contact form have?", "As few as you need to reply and qualify the enquiry: usually name, email or phone, and a short message, plus perhaps one qualifying question. Baymard Institute found even online checkouts need only about 8 fields, and an enquiry form needs fewer."),
+    ("Should I spend more on ads if my website isn't getting enquiries?", "Usually not yet. If visitors already arrive but don't get in touch, more traffic mostly means more people leaving. Fix the page and the form first, then increase spend."),
+    ("How quickly will changes to my website improve enquiries?", "Broken forms and missing calls to action can make a difference as soon as they're fixed, while content and SEO changes take longer. Change one or two things at a time and give each a few weeks so you can see what helped."),
+  ],
+  "sources": [
+    ("Nielsen Norman Group: How Long Do Users Stay on Web Pages?", "https://www.nngroup.com/articles/how-long-do-users-stay-on-web-pages/"),
+    ("Nielsen Norman Group: F-Shaped Pattern of Reading on the Web", "https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/"),
+    ("Baymard Institute: Checkout Optimization: average number of form fields", "https://baymard.com/blog/checkout-flow-average-form-fields"),
+    ("Google Analytics Help: How to generate more leads on your website", "https://support.google.com/analytics/answer/12941105"),
+    ("Google Analytics Help: How to report on your lead generation form", "https://support.google.com/analytics/answer/12944921"),
+    ("Google Analytics Help: How to measure key events", "https://support.google.com/analytics/answer/12946393"),
+    ("Google Analytics Help: Enhanced measurement events", "https://support.google.com/analytics/answer/9216061"),
+    ("Google Search Console Help: Performance report (Search results)", "https://support.google.com/webmasters/answer/7576553"),
+    ("Google for Developers: About PageSpeed Insights", "https://developers.google.com/speed/docs/insights/v5/about"),
+    ("web.dev: How the Core Web Vitals metrics thresholds were defined", "https://web.dev/articles/defining-core-web-vitals-thresholds"),
+  ],
+},
+{
   "slug": "how-much-does-seo-cost",
   "category": "SEO",
   "date": "2026-12-18",
