@@ -10,9 +10,9 @@ Mark done as `[x] YYYY-MM-DD slug`.
 - [x] 2026-12-14 google-ads-vs-meta-ads
 - [x] 2026-12-18 how-much-does-seo-cost
 - [x] 2026-12-23 website-visitors-no-enquiries
+- [x] 2026-12-25 show-up-in-ai-search
 
 ## Queue
-- [ ] How to show up in ChatGPT, Gemini and Google AI Overviews as a small business
 - [ ] Squarespace SEO: the settings most sites get wrong
 - [ ] How much should a small business spend on Google Ads per month?
 - [ ] What to put on a service business homepage to get more leads

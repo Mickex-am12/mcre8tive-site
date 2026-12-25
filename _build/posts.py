@@ -3,6 +3,119 @@
 
 POSTS = [
 {
+  "slug": "show-up-in-ai-search",
+  "category": "SEO",
+  "date": "2026-12-25",
+  "read": "7 min read",
+  "title": "How to Show Up in ChatGPT, Gemini and Google AI Overviews as a Small Business",
+  "seo_title": "How to Show Up in ChatGPT and AI Overviews | M_Cre8tive",
+  "meta": "To appear in ChatGPT, Gemini and AI Overviews: be indexed, don't block AI search crawlers, complete your Business Profile and publish clear, first-hand pages.",
+  "summary": "There's no separate trick for AI search. To show up in Google AI Overviews, AI Mode and Gemini, your pages need to be indexed in Google and eligible for a snippet, and your site must not be excluded in Search Console's generative AI setting, which includes sites by default. To show up in ChatGPT search, don't block OpenAI's OAI-SearchBot crawler in robots.txt. After that, the same things that win in ordinary search apply: clear, accurate, first-hand content, a complete Google Business Profile (and Bing Places listing) for local businesses, and real reviews.",
+  "body": """
+<p>More of my clients are asking the same question: "When someone asks ChatGPT or Google's AI for a business like mine, how do I make sure I'm the one it mentions?" There's a whole new industry selling "AI optimisation" with its own acronyms, and a lot of it is guesswork. The good news is that Google and OpenAI have both published plain guidance on what actually matters, and most of it is work a small business can do itself. Here's what the platforms say, and the order I'd tackle it in.</p>
+
+<h2>Why it's worth paying attention to</h2>
+<p>AI answers now sit at the top of many searches, and they change how people click. Pew Research Center analysed the browsing of 900 US adults in March 2025. Of the 68,879 Google searches they made, 18% produced an AI summary. When a summary appeared, people clicked a traditional search result on 8% of visits, compared with 15% when there was no summary, and they clicked a link inside the summary itself on only about 1% of visits.</p>
+<p>The lesson for a small business isn't to panic. It's that being one of the few sources the AI names matters more than it used to, because fewer people scroll past the answer to compare options.</p>
+
+<h2>How each AI tool finds businesses</h2>
+<p>These tools don't magically "know" your business. When a question needs current or local information, they search the web and summarise what they find. So the first job is making sure they can find you.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Tool</th><th>Where its information comes from</th><th>What you need to do</th></tr></thead>
+<tbody>
+<tr><td>Google AI Overviews and AI Mode</td><td>Google's search index, plus Business Profiles and Merchant Center</td><td>Be indexed and snippet-eligible; stay included in Search Console's generative AI setting</td></tr>
+<tr><td>Gemini</td><td>Can be grounded in Google Search, and can show sources</td><td>Same as Google Search</td></tr>
+<tr><td>ChatGPT search</td><td>OpenAI's OAI-SearchBot crawler and partner search providers</td><td>Allow OAI-SearchBot in robots.txt</td></tr>
+<tr><td>Microsoft Copilot and Bing AI summaries</td><td>Bing's index and Bing Places</td><td>Be indexed in Bing; claim Bing Places for Business</td></tr>
+</tbody></table></div>
+
+<h3>Google AI Overviews, AI Mode and Gemini</h3>
+<p>Google's guide to its generative AI features, updated in December 2026, is refreshingly direct. To be eligible, a page has to be indexed and eligible to appear in Google Search with a snippet. That's the same bar as normal search. Google also says it uses the same core ranking and quality systems for its AI features, so standard SEO best practice still applies.</p>
+<p>There's one newer setting to know about. In Search Console, under Settings, then Search generative AI, site owners can now exclude their site from AI Overviews, AI Mode and AI features in Google Discover. Google says it rolled this control out to all websites worldwide by August 31, 2026, and that "include" is the default. If someone set up your Search Console, it's worth a two-minute check that nobody has switched it to exclude.</p>
+<p>Gemini works on the same foundations. Google's developer documentation describes "Grounding with Google Search" as connecting Gemini to real-time web content so it can cite verifiable sources, and the Gemini app shows a Sources button on many answers. If you're visible in Google Search, you're in the pool Gemini draws from.</p>
+
+<h3>ChatGPT</h3>
+<p>OpenAI says any public website can appear in ChatGPT search. The one technical requirement is that you don't block its search crawler, <strong>OAI-SearchBot</strong>, in your robots.txt file. OpenAI runs separate bots for separate jobs:</p>
+<ul>
+<li><strong>OAI-SearchBot</strong> finds sites to show in ChatGPT's search results. Block it and your pages won't appear in ChatGPT search answers.</li>
+<li><strong>GPTBot</strong> collects content that may be used to train OpenAI's models. Blocking it is a choice about training, not about search visibility.</li>
+<li><strong>ChatGPT-User</strong> visits a page when a user asks ChatGPT to look at something. It doesn't crawl the web automatically.</li>
+</ul>
+<p>This matters because some website platforms, security plugins and hosting firewalls now block AI bots with a single switch. That can quietly remove you from ChatGPT search while you think you're simply opting out of training. OpenAI says changes to robots.txt take about 24 hours to take effect for search.</p>
+<p>ChatGPT's help centre also says it sometimes partners with other search providers, and that on iOS and Android, results for nearby businesses may include a map. That's another reason to keep your listings on the big directories accurate.</p>
+
+<h3>Microsoft Copilot</h3>
+<p>Copilot and Bing's AI summaries draw on Bing. Microsoft's advice for being cited includes clear headings, tables and FAQ sections, supporting claims with evidence, keeping content fresh, and, for local businesses, registering with Bing Places for Business so your address, hours and contact details stay current. If you've never set up Bing Webmaster Tools or Bing Places, it's quick to do and covers you here too.</p>
+
+<h2>What doesn't help (despite what you may be sold)</h2>
+<p>Google's guide lists several things you <em>don't</em> need for its AI features:</p>
+<ul>
+<li><strong>llms.txt files or other "AI text files".</strong> Google Search doesn't use them. Google says creating one for other services neither helps nor harms your visibility in Search.</li>
+<li><strong>Special schema markup for AI.</strong> Structured data isn't required, and there's no special AI markup. It's still worth using for normal rich results.</li>
+<li><strong>Chopping content into tiny "chunks" or rewriting it for machines.</strong> Google says there's no need, and no ideal page length.</li>
+<li><strong>Mass-producing pages to target every possible question.</strong> Google warns that creating content mainly to manipulate AI answers violates its scaled content abuse spam policy.</li>
+</ul>
+<p>Be wary of anyone who guarantees AI mentions. Google is explicit that even meeting every requirement doesn't guarantee your page will be shown, and none of the official guidance from Google or OpenAI involves paying for a place in the answers.</p>
+
+<h2>What does help: a checklist for small businesses</h2>
+<h3>1. Check the technical basics</h3>
+<ul>
+<li>Search Google for <code>site:yourdomain.com</code> to see whether your main pages are indexed, and check the Pages report in Google Search Console.</li>
+<li>Open <code>yourdomain.com/robots.txt</code> and make sure it doesn't block Googlebot, Bingbot or OAI-SearchBot.</li>
+<li>Check Search Console's Search generative AI setting is on "include".</li>
+<li>Make sure there's no <code>noindex</code> or <code>nosnippet</code> tag on pages you want found.</li>
+<li>Submit your sitemap to both Google Search Console and Bing Webmaster Tools.</li>
+</ul>
+
+<h3>2. Make your local listings complete</h3>
+<p>Google's guide says Business Profiles (and Merchant Center, for products) can help your services show up in AI responses as well as normal results. Google's own advice for local ranking comes down to relevance, distance and prominence, and prominence includes your reviews and the links from other websites. Google also states there's no way to pay for a better local ranking. Complete every field, pick accurate categories, add real photos, keep hours current and reply to reviews. Do the same on Bing Places. My <a href="/blog/local-seo-checklist/">local SEO checklist</a> walks through each step.</p>
+
+<h3>3. Write pages that answer real questions clearly</h3>
+<p>When an AI tool answers "Who does emergency boiler repairs in Leeds?" or "How much does a bathroom refit cost in Toronto?", it looks for pages that state the answer plainly. Google's guide says unique, first-hand content that's helpful and reliable is likely to matter more over time than any other suggestion. In practice:</p>
+<ul>
+<li>Give each main service its own page that says what you do, where, for whom and roughly what it costs.</li>
+<li>Answer the questions customers actually ask you on the phone, in plain words, near the top of the page.</li>
+<li>Add what only you can say: your process, real photos of your work, how long jobs usually take, what's included.</li>
+<li>Keep facts accurate and up to date. An AI tool repeating last year's prices or opening hours costs you more than an out-of-date page ever did.</li>
+<li>Use clear headings, and a short FAQ section where it genuinely helps the reader.</li>
+</ul>
+
+<h3>4. Be mentioned in other places</h3>
+<p>AI answers often draw on more than your own site. Pew found that Wikipedia, YouTube and Reddit were among the most frequently cited sources in Google's AI summaries. You don't need to chase those, but being consistently described across trusted places helps: industry directories, local news, trade associations, partner businesses and review platforms. It's the same work that builds prominence for local SEO.</p>
+
+<h2>How to tell if it's working</h2>
+<ul>
+<li><strong>Google Search Console</strong> now has a Generative AI performance report and an Insights report showing how your content appears in AI Overviews and AI Mode.</li>
+<li><strong>Bing Webmaster Tools</strong> has an AI Performance report showing how often your pages are cited in Copilot and Bing's AI summaries, and which phrases led to them.</li>
+<li><strong>Google Analytics</strong> can show ChatGPT visits. OpenAI says ChatGPT automatically adds <code>utm_source=chatgpt.com</code> to links it sends people through.</li>
+<li><strong>Ask the tools yourself</strong> every month or so: "Who are the best [your service] in [your town]?" Results vary by person and change often, so treat it as a rough check, not a ranking report.</li>
+<li><strong>Ask new customers</strong> how they found you. "ChatGPT recommended you" is becoming a real answer.</li>
+</ul>
+
+<h2>What to do next</h2>
+<p>Most small businesses that don't show up in AI answers have a fixable reason: a blocked crawler, thin service pages, an incomplete Business Profile or no Bing presence at all. If you'd like help, my <a href="/services/seo/">SEO service</a> covers the technical checks, local listings and content together. Or start with a <a href="/#audit">free website audit</a>, and I'll check whether search engines and AI tools can find you and what I'd fix first.</p>
+""",
+  "faqs": [
+    ("How do I get my business recommended by ChatGPT?", "Make sure your robots.txt doesn't block OpenAI's OAI-SearchBot crawler, since OpenAI says any public website can appear in ChatGPT search if it isn't blocked. Then publish clear service pages and keep your business listings accurate. No one can guarantee a recommendation."),
+    ("Do I need an llms.txt file to appear in AI Overviews?", "No. Google says its Search features, including AI Overviews and AI Mode, don't use llms.txt or other AI-specific files, and that creating one neither helps nor harms your visibility in Google Search."),
+    ("Can I pay to appear in AI Overviews or ChatGPT answers?", "The official guidance from Google and OpenAI doesn't involve paying for a place in these answers, and Google says there's no way to request or pay for a better local ranking. Be cautious of anyone guaranteeing AI mentions."),
+    ("Will blocking GPTBot remove me from ChatGPT?", "Not from search. GPTBot collects content that may be used for training, while OAI-SearchBot finds sites for ChatGPT search. Blocking only GPTBot doesn't stop you appearing in ChatGPT search results."),
+    ("How can I see if my site appears in AI search?", "Use the Generative AI performance report in Google Search Console, the AI Performance report in Bing Webmaster Tools, and look for visits tagged utm_source=chatgpt.com in Google Analytics."),
+  ],
+  "sources": [
+    ("Google Search Central: Optimizing your website for generative AI features on Google Search", "https://developers.google.com/search/docs/appearance/ai-features"),
+    ("Google Search Console Help: Search generative AI control", "https://support.google.com/webmasters/answer/16908024"),
+    ("Google Business Profile Help: How to improve your local ranking on Google", "https://support.google.com/business/answer/7091"),
+    ("Google AI for Developers: Grounding with Google Search", "https://ai.google.dev/gemini-api/docs/google-search"),
+    ("Gemini Apps Help: View related sources from Gemini Apps", "https://support.google.com/gemini/answer/14143489"),
+    ("OpenAI: Overview of OpenAI crawlers", "https://developers.openai.com/api/docs/bots"),
+    ("OpenAI Help Center: Publishers and developers FAQ", "https://help.openai.com/en/articles/12627856-publishers-and-developers-faq"),
+    ("OpenAI Help Center: Searching the web with ChatGPT", "https://help.openai.com/en/articles/9237897-chatgpt-search"),
+    ("Bing Webmaster Blog: Introducing AI Performance in Bing Webmaster Tools", "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview"),
+    ("Pew Research Center: Google users are less likely to click on links when an AI summary appears in the results", "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"),
+  ],
+},
+{
   "slug": "website-visitors-no-enquiries",
   "category": "Web Design",
   "date": "2026-12-23",
