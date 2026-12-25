@@ -213,6 +213,18 @@
       <h2 class="h2">What clients say on Upwork</h2>
       <div class="up-badges"><span><b>Top Rated Plus</b> freelancer</span><span><b>93%</b> Job Success Score</span><span><b>51</b> completed jobs</span><span class="up-gold"><b>Squarespace</b> Gold Partner</span></div>
     </div>
+    <div class="vtest">
+      <button class="vtest-player" type="button" data-yt="gb-8KeAmt_4" aria-label="Play video testimonial from a real estate website client">
+        <img src="https://i.ytimg.com/vi/gb-8KeAmt_4/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+        <span class="vtest-play" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+      </button>
+      <div class="vtest-copy">
+        <div class="eyebrow">Video testimonial</div>
+        <h3 class="h3">Hear it from a client</h3>
+        <p>A real estate client shares his experience of working with me on his property website.</p>
+        <a class="link-arrow" href="https://www.youtube.com/shorts/gb-8KeAmt_4" target="_blank" rel="noopener">Watch on YouTube →</a>
+      </div>
+    </div>
     <div class="grid g3">
       <figure class="quote">
         <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
@@ -350,5 +362,6 @@
   n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');t.setAttribute('aria-expanded','false');});});
   document.getElementById('year').textContent=new Date().getFullYear();
 </script>
+<script>document.querySelectorAll('.vtest-player').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0';f.title='Client video testimonial';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;b.replaceWith(f);f.className='vtest-player';});});</script>
 </body>
 </html>

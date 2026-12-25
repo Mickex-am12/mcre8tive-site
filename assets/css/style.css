@@ -421,3 +421,14 @@ a.card:hover .icon-box{transform:rotate(-8deg) scale(1.08);background:#D6E5FD}
 .gold-badge{display:inline-flex;align-items:center;gap:8px;margin:22px 0 4px;padding:9px 16px;border-radius:999px;background:linear-gradient(135deg,#FFF6DB,#F6E3A8);border:1px solid #D9B44A;color:#6B4E00;font-weight:700;font-size:15px}
 .up-badges .up-gold{background:linear-gradient(135deg,#FFF6DB,#F6E3A8);border-color:#D9B44A;color:#6B4E00}
 .up-badges .up-gold b{color:#6B4E00}
+
+/* Video testimonial */
+.vtest{display:flex;align-items:center;gap:40px;max-width:820px;margin:0 auto 44px;padding:24px;border-radius:var(--radius);background:#fff;box-shadow:0 10px 30px rgba(7,17,35,.08)}
+.vtest-player{position:relative;flex:0 0 240px;aspect-ratio:9/16;border:0;padding:0;border-radius:14px;overflow:hidden;background:#071123;cursor:pointer;display:block;width:240px}
+.vtest-player img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.35)}
+iframe.vtest-player{height:auto}
+.vtest-play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:#0050D1;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,80,209,.45);transition:transform .2s}
+.vtest-player:hover .vtest-play{transform:scale(1.08)}
+.vtest-copy .h3{margin:6px 0 10px;font-size:26px;line-height:1.2;font-weight:700;font-family:var(--head);color:var(--ink)}
+.vtest-copy p{margin:0 0 14px}
+@media (max-width:700px){.vtest{flex-direction:column;text-align:center;gap:22px}.vtest-player{flex-basis:auto;width:220px}}
