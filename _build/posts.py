@@ -3,6 +3,130 @@
 
 POSTS = [
 {
+  "slug": "squarespace-seo-settings",
+  "category": "SEO",
+  "date": "2026-12-28",
+  "read": "7 min read",
+  "title": "Squarespace SEO: The Settings Most Sites Get Wrong",
+  "seo_title": "Squarespace SEO Settings Most Sites Get Wrong | M_Cre8tive",
+  "meta": "Most Squarespace SEO problems are settings: hidden pages, blank SEO descriptions, missing redirects, messy slugs and no Search Console. Here's how to fix each.",
+  "summary": "Squarespace handles the technical basics for you, including a sitemap, mobile layouts, structured data and redirects from extra domains. What it can't do is fill in your settings. The mistakes I see most are pages accidentally hidden from search, blank or repeated SEO titles and descriptions, URL slugs changed without a 301 redirect in URL mappings, random-character blog URLs, missing image alt text, SSL not set to Secure, and Google Search Console never connected. Each one takes minutes to fix.",
+  "body": """
+<p>Squarespace sites can rank perfectly well on Google. When one of my clients' Squarespace sites isn't showing up, the cause is rarely the platform. It's usually a setting: a page someone hid during the build and forgot about, a slug that was renamed without a redirect, or SEO descriptions that were never filled in. Below are the settings I check first on every Squarespace site, with the menu paths from Squarespace's own help centre, so you can work through them yourself.</p>
+
+<h2>What Squarespace already does for you</h2>
+<p>It helps to know what you don't need to worry about. According to Squarespace, every site automatically gets:</p>
+<ul>
+<li>A sitemap at <code>yourdomain.com/sitemap.xml</code>, updated automatically when you add or remove content (usually within an hour, and up to 24 hours).</li>
+<li>Clean, static URLs such as <code>yoursite.com/about</code>.</li>
+<li>Structured data for websites, organisations, local businesses, blog posts, events and products.</li>
+<li>Mobile-optimised layouts.</li>
+<li>301 redirects from any extra custom domains you've connected to your primary domain.</li>
+</ul>
+<p>So you don't need plugins or code for the basics. What Squarespace leaves to you is the content of your settings, and that's where most sites slip.</p>
+
+<h2>1. Pages accidentally hidden from search</h2>
+<p>This is the one that does the most damage, because a hidden page can't rank at all. Squarespace lists the common reasons a site or page doesn't appear in Google, and several are switches that are easy to leave on after a build:</p>
+<ul>
+<li><strong>Site-wide crawler block.</strong> In the Settings panel, under <strong>Crawlers</strong>, there's a box called "Block search engine crawlers". When it's checked, Squarespace adds <code>Disallow: /</code> to your robots.txt and search engines won't index the site, even though visitors can still see it.</li>
+<li><strong>"Hide page from search results".</strong> In each page's settings, on the <strong>SEO</strong> tab. Hiding a collection page, such as your blog or shop, also hides every item in it.</li>
+<li><strong>A noindex tag in code injection.</strong> Sometimes added by a designer to keep a page out of search during development.</li>
+<li><strong>Passwords and disabled pages.</strong> A site-wide password, page password or unticked "Enable" box all keep pages out of Google. So does leaving the site on a trial, which Squarespace says is hidden from search engines.</li>
+</ul>
+<p>The quickest check is to open <code>yourdomain.com/sitemap.xml</code>. Squarespace leaves hidden, disabled and password-protected pages out of the sitemap, so if an important page isn't listed there, one of these settings is the likely reason.</p>
+
+<h3>The AI crawler checkbox</h3>
+<p>On the same Crawlers screen there's a second box: "Block known artificial intelligence crawlers". It's unchecked by default. Squarespace's list of bots it blocks includes GPTBot, ClaudeBot, Google-Extended, CCBot and more than 20 others. Squarespace warns that excluding AI crawlers "might negatively impact your site traffic", and its AI search guide says to uncheck it if you want to appear in AI-powered results. If someone ticked it without thinking about the trade-off, it's worth a second look. I covered how AI search tools find businesses in <a href="/blog/show-up-in-ai-search/">how to show up in ChatGPT and AI Overviews</a>.</p>
+
+<h2>2. Weak or duplicate SEO titles</h2>
+<p>Squarespace builds the title that appears in Google and browser tabs from a format you set once. You'll find it in the <strong>SEO</strong> panel (now labelled SEO/AI Visibility on version 7.1), under <strong>SEO Settings</strong>, then <strong>Search Appearance</strong>, with separate tabs for Home, Pages and Items. The defaults are:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Page type</th><th>Default format</th><th>What I usually change</th></tr></thead>
+<tbody>
+<tr><td>Homepage</td><td>Site title only</td><td>Add what you do and where, e.g. "Bright Plumbing | Emergency Plumber in Leeds"</td></tr>
+<tr><td>Pages</td><td>Page SEO title, then site title</td><td>Usually fine, if each page has its own SEO title</td></tr>
+<tr><td>Blog posts and products</td><td>Item SEO title, then site title</td><td>Usually fine; check every post has a clear title</td></tr>
+</tbody></table></div>
+<p>The real problem is usually on individual pages. A page called "Services" with no separate SEO title shows up in Google as "Services" plus your business name, which tells a searcher nothing. Give each important page its own SEO title on its SEO tab, describing the service and location.</p>
+<p>Google's guidance backs this up: every page should have a unique, descriptive title, avoid vague labels like "Home", and avoid repeating keywords. There's no fixed character limit, but Google truncates long titles to fit the screen. Squarespace's checklist suggests keeping your site title under 60 characters, which is a sensible target for page titles too.</p>
+
+<h2>3. Blank SEO descriptions</h2>
+<p>Every page, blog post, product and event has an SEO description field on its SEO tab. The homepage uses the <strong>SEO site description</strong> under SEO Settings, then Search Appearance, then the Home tab. Squarespace recommends 50 to 300 characters, notes that search engines cut descriptions off at around 160, and caps the field at 400.</p>
+<p>If you leave a field blank, search engines pull other text from the page instead: blog posts show their excerpt and products their product description. Google says it only uses your meta description when it describes the page better than the page content alone, so it won't always appear. But a specific, unique description gives you the best chance of controlling that snippet, and Google advises against using the same description across pages. If you don't have time for all of them, Google suggests starting with your homepage and most popular pages.</p>
+<p>On version 7.1, Squarespace's <strong>SEO Report</strong> tool scans for missing descriptions and alt text, which makes this a quick job to audit.</p>
+
+<h2>4. Changing URLs without a redirect</h2>
+<p>This is the setting that quietly loses rankings during a redesign. Squarespace is clear that changing a page's URL slug does <strong>not</strong> redirect the old address: old links simply hit a 404 page. Any Google ranking or backlinks the old URL had are lost until you add a redirect.</p>
+<p>Redirects live in the <strong>Developer tools</strong> panel, under <strong>URL mappings</strong>. Each redirect goes on its own line, old slug first:</p>
+<p><code>/plumbing-services -&gt; /emergency-plumber 301</code></p>
+<p>A few rules from Squarespace's documentation that trip people up:</p>
+<ul>
+<li>Use <code>301</code> for permanent moves and <code>302</code> only for temporary ones.</li>
+<li>A redirect only works if the old page has been deleted or disabled.</li>
+<li>Redirects run top to bottom, so put specific ones above broad ones.</li>
+<li>Slugs are forced to lowercase, so old links with capital letters need their own redirect.</li>
+<li>You can't redirect from the homepage, image or file URLs.</li>
+</ul>
+<p>If you've moved from another platform, the old site's URLs almost certainly don't match your new Squarespace ones, so map every old page that had traffic or links.</p>
+
+<h2>5. Random-character slugs and blog URL format</h2>
+<p>If you save a blog post or event before giving it a title, Squarespace gives it a slug made of random characters. Squarespace's checklist recommends replacing these with real words. Change them early, because changing a slug on a published post means adding a redirect.</p>
+<p>For new posts, set the <strong>Post URL format</strong> in the Blog preferences panel so it includes the post title (<code>%t</code>). The format only applies to posts created after the change; existing posts keep their URLs.</p>
+
+<h2>6. Images without alt text</h2>
+<p>Squarespace uses an image's description as its alt text, or the file name if there's no description. That means a photo uploaded as "IMG_4821.jpg" with no description tells search engines and screen readers very little. Squarespace recommends describing each image, using readable file names, keeping images under 500 KB and keeping each page under 5 MB in total.</p>
+
+<h2>7. SSL, domains and Search Console</h2>
+<ul>
+<li><strong>SSL.</strong> Squarespace includes free SSL certificates but says you need to set SSL to Secure, and that sites without it may rank lower.</li>
+<li><strong>Primary domain.</strong> Make sure your custom domain is set as primary. Other custom domains redirect to it, but the built-in <code>.squarespace.com</code> address doesn't.</li>
+<li><strong>Google Search Console.</strong> Connect it from the Analytics panel, under <strong>Search keywords</strong>, then <strong>Connect</strong>. Squarespace says keyword data can take 72 hours to appear. It isn't strictly required, since Squarespace maintains your sitemap automatically, but submitting <code>/sitemap.xml</code> in Search Console lets you see which pages Google has indexed and request indexing after big changes.</li>
+<li><strong>Bing Webmaster Tools.</strong> Squarespace's checklist recommends verifying here too, to manage your Bing and Yahoo results.</li>
+</ul>
+<p>One more from the checklist for local businesses: if you have a physical location, add a contact page with your address and a map, and set up a Google Business Profile. My <a href="/blog/local-seo-checklist/">local SEO checklist</a> goes into that in detail.</p>
+
+<h2>A 15-minute Squarespace SEO check</h2>
+<ol>
+<li>Settings, then Crawlers: make sure "Block search engine crawlers" is unchecked, and decide deliberately about the AI crawler box.</li>
+<li>Open <code>/sitemap.xml</code> and confirm every important page is listed.</li>
+<li>Check each key page's SEO tab: unique SEO title, unique description, not hidden.</li>
+<li>Review your homepage title format and site description.</li>
+<li>Run the SEO Report (version 7.1) for missing alt text and descriptions.</li>
+<li>Look for random-character slugs and check URL mappings covers any URLs you've changed.</li>
+<li>Confirm SSL is Secure and your custom domain is primary.</li>
+<li>Connect Search Console and check the pages report for anything not indexed.</li>
+</ol>
+<p>Fixing settings won't make a thin page rank on its own. Squarespace's own support team says it can't guarantee rankings, and neither can anyone else. But these fixes remove the obstacles, so your content gets a fair chance.</p>
+
+<h2>What to do next</h2>
+<p>If you'd rather have someone check this for you, my <a href="/services/seo/">SEO service</a> covers Squarespace set-up, redirects after redesigns and the content that helps pages rank. Or start with a <a href="/#audit">free website audit</a>, and I'll tell you which of these settings are holding your site back.</p>
+""",
+  "faqs": [
+    ("Is Squarespace good for SEO?", "Yes. Squarespace automatically creates a sitemap, clean URLs, structured data and mobile layouts. Most ranking problems on Squarespace come from settings and content, such as hidden pages, blank SEO descriptions and missing redirects, rather than the platform."),
+    ("Does Squarespace redirect old URLs automatically when I change a slug?", "No. Squarespace says changing a URL slug doesn't redirect traffic from the old address, so old links show a 404 page. Add a 301 redirect in Developer tools, under URL mappings."),
+    ("How long should a Squarespace SEO description be?", "Squarespace recommends 50 to 300 characters and notes that search engines cut descriptions off at around 160 characters. The field's limit is 400 characters."),
+    ("Do I need to submit my Squarespace sitemap to Google?", "It isn't required, because Squarespace creates and updates your sitemap automatically at /sitemap.xml. Connecting Google Search Console and submitting it is still worth doing, so you can see which pages are indexed."),
+    ("Should I tick 'Block known artificial intelligence crawlers' in Squarespace?", "It's a choice about whether AI companies can crawl your content. It's unchecked by default, and Squarespace warns that blocking AI crawlers might reduce your site traffic and recommends leaving it unchecked if you want to appear in AI-powered search results."),
+  ],
+  "sources": [
+    ("Squarespace Help: SEO checklist", "https://support.squarespace.com/hc/en-us/articles/360002090267-SEO-checklist"),
+    ("Squarespace Help: How does Squarespace optimize my site for search results?", "https://support.squarespace.com/hc/en-us/articles/206744067-How-does-Squarespace-optimize-my-site-for-search-results"),
+    ("Squarespace Help: Why doesn't my site appear in Google search results?", "https://support.squarespace.com/hc/en-us/articles/205813898-Why-doesn-t-my-site-appear-in-Google-search-results"),
+    ("Squarespace Help: Hiding your site from search results", "https://support.squarespace.com/hc/en-us/articles/21829426828045-Hiding-your-site-from-search-results"),
+    ("Squarespace Help: Request that AI models exclude your site", "https://support.squarespace.com/hc/en-us/articles/360022347072-Request-that-AI-models-exclude-your-site"),
+    ("Squarespace Help: Optimize your site for AI-powered search engines", "https://support.squarespace.com/hc/en-us/articles/38299115788813-Optimize-your-site-for-AI-powered-search-engines"),
+    ("Squarespace Help: Change how page titles appear in search engines, browser tabs, and social shares", "https://support.squarespace.com/hc/en-us/articles/205814428-Change-how-page-titles-appear-in-search-engines-browser-tabs-and-social-shares"),
+    ("Squarespace Help: Add SEO descriptions to your site, pages, and products", "https://support.squarespace.com/hc/en-us/articles/206016198-Adding-SEO-descriptions"),
+    ("Squarespace Help: URL mappings", "https://support.squarespace.com/hc/en-us/articles/205815308-URL-mappings"),
+    ("Squarespace Help: URL slugs", "https://support.squarespace.com/hc/en-us/articles/205814578-URL-slugs"),
+    ("Squarespace Help: View your site map", "https://support.squarespace.com/hc/en-us/articles/206543547-View-your-site-map"),
+    ("Squarespace Help: Setting a primary domain", "https://support.squarespace.com/hc/en-us/articles/205812368-Setting-a-primary-domain"),
+    ("Squarespace Help: Verify your site with Google Search Console", "https://support.squarespace.com/hc/en-us/articles/205813918-Verify-your-site-with-Google-Search-Console"),
+    ("Google Search Central: Influencing title links in Google Search", "https://developers.google.com/search/docs/appearance/title-link"),
+    ("Google Search Central: How to write meta descriptions", "https://developers.google.com/search/docs/appearance/snippet"),
+  ],
+},
+{
   "slug": "show-up-in-ai-search",
   "category": "SEO",
   "date": "2026-12-25",
