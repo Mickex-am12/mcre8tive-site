@@ -50,6 +50,22 @@ the HTML is built here with Python and committed.
    Netlify's free plan only deploys commits from this GitHub account; any other author email makes the deploy fail.
 8. After it is live, confirm `https://mcre8tive.com/blog/<slug>/` loads, then report
    the title and link.
+9. Share it on LinkedIn through the Buffer connector, only once the post is live.
+   - Buffer organisation "My organization" (`6b0fb21dcac8b0d6698e1e12`), LinkedIn profile
+     channel "Michael Adeyemi" (`6b0fd2878541f09ecb192e36`). Check with `list_channels`
+     that this channel is still there and connected.
+   - Upload the preview image with `upload_asset` from its public URL,
+     `https://mcre8tive.com/assets/img/blog/<slug>.jpg`. Buffer fetching it is also a
+     sign the deploy is live.
+   - Create one image post (`create_post`, `schedulingType` automatic, `mode` shareNow) with
+     the image attached and alt text giving the post title. Text: 150 to 250 words in
+     Michael's voice; open with the question or problem, give the answer and 2 to 4 key
+     points, end with `Read it here: https://mcre8tive.com/blog/<slug>/` and 3 or 4
+     hashtags. Every number must appear in the blog post and its sources. No emoji, no hype.
+     LinkedIn Articles can't be published through Buffer, so this is a regular post.
+   - Check with `get_post` that the status becomes sent. If Buffer fails, try once more;
+     if it still fails, report it. The blog post stays published either way, and never
+     post the same article twice.
 
 ## Rules
 
