@@ -4,6 +4,7 @@ Edit content in _build/content.py, then re-run and redeploy."""
 import json, os, html, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from posts import POSTS
+import og
 POSTS = sorted(POSTS, key=lambda p: p["date"], reverse=True)
 from content import SPRINT, SERVICES, PRICING_PAGE, OVERVIEW, WORK, PRIVACY, TERMS, LEGAL_UPDATED, ABOUT, HOME_FAQS
 
@@ -31,7 +32,7 @@ PERSON = {"@type": "Person", "@id": SITE + "/about/#michael", "name": "Michael A
 def graph(*nodes):
     return {"@context": "https://schema.org", "@graph": [ORG, PERSON] + list(nodes)}
 
-def head(title, desc, path, schema=None):
+def head(title, desc, path, schema=None, image="/assets/img/og-image.jpg"):
     s = "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>\n' for x in (schema or []))
     return f'''<!doctype html>
 <html lang="en">
@@ -48,7 +49,9 @@ def head(title, desc, path, schema=None):
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{SITE}{path}">
-<meta property="og:image" content="{SITE}/assets/img/og-image.jpg">
+<meta property="og:image" content="{SITE}{image}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -442,8 +445,9 @@ def blog_pages():
     write(path, head("Blog | Web Design, SEO & Marketing Tips | M_Cre8tive", "Practical guides on website costs, Squarespace vs WordPress, local SEO, ads and automation for small business owners.", path, [graph(blog_schema), crumb_schema(items)]) + HEADER + body + FOOTER)
     for p in POSTS:
         url = f"/blog/{p['slug']}/"; items = [("Blog", "/blog/"), (p["title"], url)]
+        img = og.make(p)
         art = {"@type": "BlogPosting", "@id": SITE + url + "#article", "headline": p["title"], "description": p["meta"], "url": SITE + url,
-               "mainEntityOfPage": SITE + url, "datePublished": p["date"], "dateModified": p["date"], "image": SITE + "/assets/img/og-image.jpg",
+               "mainEntityOfPage": SITE + url, "datePublished": p["date"], "dateModified": p["date"], "image": SITE + img,
                "author": {"@id": SITE + "/about/#michael"}, "publisher": {"@id": SITE + "/#org"}, "articleSection": p["category"], "inLanguage": "en"}
         srcs = "".join(f'<li><a href="{u}" target="_blank" rel="noopener">{e(n)}</a></li>' for n, u in p["sources"])
         rest = [o for o in POSTS if o["slug"] != p["slug"]]
@@ -463,7 +467,7 @@ def blog_pages():
 {CTA.format(title="Get your free website audit", text="A personal video review of what is costing you leads and what to fix first, within 48 hours.", button="Send me my free audit", page=e(p["title"]))}
 </main>
 '''
-        write(url, head(p["seo_title"], p["meta"], url, [graph(art), faq_schema(p["faqs"]), crumb_schema(items)]) + HEADER + body + FOOTER)
+        write(url, head(p["seo_title"], p["meta"], url, [graph(art), faq_schema(p["faqs"]), crumb_schema(items)], image=img) + HEADER + body + FOOTER)
 
 def sitemap():
     latest = POSTS[0]["date"] if POSTS else "2026-12-07"

@@ -34,9 +34,14 @@ the HTML is built here with Python and committed.
    for small business owners in the US, UK and Canada. Voice: Michael, first person
    where natural ("I usually recommend…"). No hype, no emoji, no filler.
 4. Run `python3 _build/build.py`. It rebuilds every page, the blog index, the
-   homepage's latest-posts cards, `sitemap.xml` and `llms.txt`.
+   homepage's latest-posts cards, `sitemap.xml` and `llms.txt`. It also makes each post's
+   social preview image (1200x630, from the post's title and category) at
+   `assets/img/blog/<slug>.jpg` with `_build/og.py`, and uses it for the post's `og:image`
+   and JSON-LD `image`. Needs Pillow (`pip install Pillow --break-system-packages` if missing).
 5. Check: the build printed no errors; `blog/<slug>/index.html` exists; the page's
    JSON-LD parses (`python3 -c` with `json.loads`); no `{{`, `None` or `TODO` in the output.
+   Open `assets/img/blog/<slug>.jpg` and check the title is fully visible and reads well.
+   Commit the new image with the post.
 6. Mark the topic `[x]` in `CONTENT_PLAN.md` with the date and slug.
    When fewer than 6 topics are left, add 10 new ones in the same style, based on
    what small business owners are searching for now and on Michael's services.
