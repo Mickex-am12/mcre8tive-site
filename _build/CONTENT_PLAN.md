@@ -12,9 +12,9 @@ Mark done as `[x] YYYY-MM-DD slug`.
 - [x] 2026-12-23 website-visitors-no-enquiries
 - [x] 2026-12-25 show-up-in-ai-search
 - [x] 2026-12-28 squarespace-seo-settings
+- [x] 2026-12-30 google-ads-budget
 
 ## Queue
-- [ ] How much should a small business spend on Google Ads per month?
 - [ ] What to put on a service business homepage to get more leads
 - [ ] Email marketing for small businesses: where to start
 - [ ] How to get more Google reviews without breaking Google's rules

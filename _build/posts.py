@@ -3,6 +3,101 @@
 
 POSTS = [
 {
+  "slug": "google-ads-budget",
+  "category": "Paid Ads",
+  "date": "2026-12-30",
+  "read": "7 min read",
+  "title": "How Much Should a Small Business Spend on Google Ads per Month?",
+  "seo_title": "How Much to Spend on Google Ads per Month | M_Cre8tive",
+  "meta": "Set your Google Ads budget from leads, not guesswork: leads wanted × cost per lead. At 2026 averages, 10 to 20 leads costs roughly $300 to $2,600 a month.",
+  "summary": "Work your Google Ads budget out backwards: the number of leads you want each month multiplied by the cost per lead in your industry. LocaliQ's 2026 benchmarks put the average search cost per lead at $66.69, so 10 to 20 leads a month typically means about $670 to $1,330 in ad spend, from around $300 for auto repair to over $2,600 for law firms. Divide the monthly figure by 30.4 to get your daily budget, and add any management fee on top.",
+  "body": """
+<p>"How much should I put into Google Ads?" usually comes right after "should I run Google Ads at all?" The honest answer is that there's no single right number, but there is a right way to work it out. Instead of picking a round figure like $500 and hoping, start from how many enquiries you want and what each one is likely to cost in your industry. Below is the method I use with clients, the current benchmark numbers to plug into it, and how Google actually spends your budget once you set it.</p>
+
+<h2>The simple formula</h2>
+<p>There are two ways to size a Google Ads budget, and both start from leads.</p>
+<ol>
+<li><strong>From cost per lead:</strong> monthly budget = leads you want × average cost per lead in your industry.</li>
+<li><strong>From clicks:</strong> clicks needed = leads you want ÷ conversion rate. Then monthly budget = clicks needed × average cost per click.</li>
+</ol>
+<p>For example, using LocaliQ's 2026 all-industry averages (a $5.42 cost per click and an 8.18% conversion rate), 15 leads would need about 183 clicks, or roughly $990 a month. Using the average cost per lead of $66.69 instead, 15 leads comes to about $1,000. The two methods won't always match exactly, because the averages are calculated separately, but they'll put you in the same range.</p>
+<p>Once you have a monthly figure, divide it by 30.4 to get your average daily budget, which is the number Google Ads actually asks for. A $1,000 monthly budget is about $33 a day.</p>
+
+<h2>What leads cost in your industry</h2>
+<p>These are search advertising benchmarks from LocaliQ and WordStream's 2026 report, based on thousands of their customers' campaigns. I've used the report's cost per lead to show what 10 and 20 leads a month would cost, rounded to the nearest $10.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Industry</th><th>Avg. cost per click</th><th>Avg. cost per lead</th><th>10 leads a month</th><th>20 leads a month</th><th>Daily budget for 20 leads</th></tr></thead>
+<tbody>
+<tr><td>Attorneys and legal services</td><td>$9.87</td><td>$131.63</td><td>$1,320</td><td>$2,630</td><td>about $87</td></tr>
+<tr><td>Business services</td><td>$5.87</td><td>$93.69</td><td>$940</td><td>$1,870</td><td>about $62</td></tr>
+<tr><td>Home and home improvement</td><td>$8.33</td><td>$90.92</td><td>$910</td><td>$1,820</td><td>about $60</td></tr>
+<tr><td>Dentists and dental services</td><td>$8.00</td><td>$72.97</td><td>$730</td><td>$1,460</td><td>about $48</td></tr>
+<tr><td>Health and fitness</td><td>$6.17</td><td>$67.36</td><td>$670</td><td>$1,350</td><td>about $44</td></tr>
+<tr><td>Beauty and personal care</td><td>$4.62</td><td>$39.25</td><td>$390</td><td>$790</td><td>about $26</td></tr>
+<tr><td>Automotive repair, service and parts</td><td>$4.35</td><td>$29.96</td><td>$300</td><td>$600</td><td>about $20</td></tr>
+</tbody></table></div>
+<p>Treat these as a starting point, not a quote. Averages hide a lot: a plumber in a big city will usually pay more than one in a small town, and your own landing page and offer will move your conversion rate up or down. Costs in the UK and Canada will also differ from these figures, so check your own market (more on that below).</p>
+
+<h2>How many leads should you aim for?</h2>
+<p>The number of leads you plan for matters as much as the cost of each one, because too small a budget gives you too little data to judge anything. Two things help set it.</p>
+<h3>What a customer is worth</h3>
+<p>Start with how many leads turn into paying customers and what a customer is worth to you. If you close one in three leads and an average job brings in $1,200 of profit, ten leads should produce three or four customers, which easily covers a $910 spend in home improvement. If a customer is worth $80, the same spend won't pay back, and you'd need a cheaper channel or a higher-value offer first.</p>
+<h3>Enough data for Google's automated bidding</h3>
+<p>Most campaigns now use Smart Bidding, where Google sets bids automatically to get you conversions. Google says you need conversion tracking switched on to use it, and recommends judging performance over a period with at least 30 conversions, such as a month or longer. You can start Target CPA bidding with no conversion history, but it works best once it has data to learn from.</p>
+<p>At the all-industry average cost per lead, 30 conversions a month works out at about $2,000. Many small businesses start below that, and that's fine. Just keep the campaign narrow (your main service, your main area, a tight set of keywords) so the budget isn't spread across too many places to learn anything, and judge it over a longer period.</p>
+
+<h2>Check your own market with Keyword Planner</h2>
+<p>Benchmarks tell you what's typical. Google's free Keyword Planner, inside your Google Ads account, tells you what the searches you actually care about cost in your area. For each keyword it shows a "top of page bid" range: the low end approximates the 20th percentile of what advertisers have historically paid for a top-of-page position, and the high end approximates the 80th percentile, based on your location and network settings.</p>
+<p>A practical check: take the high end for your main keywords and multiply it by the number of clicks you want a day. If your budget only buys a handful of clicks a day at those prices, either narrow your keywords and location, or raise the budget. Google notes some limits worth knowing: bid ranges are based on the last 30 days of data, new accounts get forecasts based on average data across all advertisers, and forecasts for small geographic areas are less accurate.</p>
+
+<h2>How Google actually spends your budget</h2>
+<p>This catches a lot of people out. Your daily budget is an <em>average</em>, not a hard daily cap. Google spends more on days when clicks and conversions are more likely and less on quieter days. According to Google Ads Help:</p>
+<ul>
+<li>On any single day, most campaigns can spend up to <strong>two times</strong> your average daily budget.</li>
+<li>Over a month, you won't be charged more than <strong>30.4 times</strong> your average daily budget (30.4 being the average number of days in a month).</li>
+</ul>
+<p>So a $40 daily budget might spend $70 on a Monday and $15 on a Sunday, but you won't pay more than $1,216 for the month. Set the daily figure based on what you're comfortable spending over a whole month, not on any one day.</p>
+<h3>The "Limited by budget" status</h3>
+<p>If a campaign shows "Limited by budget", Google is telling you the campaign could get more traffic, or is underperforming, because of its budget. Google will often suggest a higher recommended budget. That isn't automatically a reason to spend more. If the campaign is already profitable, raising the budget is worth testing. If it isn't, fix the targeting, keywords or landing page first; more budget will just buy more of the same results.</p>
+
+<h2>A pay-per-lead alternative: Local Services Ads</h2>
+<p>If you're a local service business such as a plumber, cleaner or locksmith, Local Services Ads may suit a small budget better. You pay for valid leads (calls, messages or bookings) rather than clicks, and you set an average weekly budget instead of a daily one. Google says leads are checked when the customer first gets in touch, and lead quality is reassessed over 30 days, with some low-quality leads credited automatically.</p>
+<p>These ads are changing. Google is moving Local Services Ads into Google Ads as Performance Max campaigns with pay-per-lead goals. The first US advertisers began moving in August 2026, broader US groups follow in late 2026, and non-US accounts move in 2027. Under the new setup, your monthly spend won't exceed your daily average (weekly budget divided by 7) multiplied by 30.4. If you're already running them, watch for Google's emails, which arrive 14 days and 7 days before your account moves.</p>
+
+<h2>When to raise or lower your budget</h2>
+<ul>
+<li><strong>Raise it</strong> when your cost per customer (not just per lead) is comfortably below what a customer is worth, and the campaign shows "Limited by budget".</li>
+<li><strong>Hold it</strong> for the first four to six weeks while you collect data, unless something is clearly broken.</li>
+<li><strong>Lower it, or pause and fix,</strong> when leads come in but don't turn into customers, or when you're paying for clicks that never convert. That's usually a keyword or website problem, not a budget problem.</li>
+<li><strong>Change it gradually.</strong> Big swings make it harder to tell what caused a change in results.</li>
+</ul>
+<p>If you're still deciding between platforms, my comparison of <a href="/blog/google-ads-vs-meta-ads/">Google Ads vs Meta Ads</a> covers when each makes sense.</p>
+
+<h2>Don't forget the costs around the ad spend</h2>
+<p>Your Google Ads budget is only the money paid to Google. If someone manages the account for you, their fee is on top, so budget for both. You can see how I price ads management on my <a href="/pricing/">pricing page</a>. And the cheapest way to lower your cost per lead is usually not a smaller budget but a better landing page: a page that converts twice as well halves what each lead costs.</p>
+
+<h2>What to do next</h2>
+<p>Pick the number of leads you want a month, multiply it by your industry's cost per lead, check your main keywords in Keyword Planner, and divide by 30.4 for your daily budget. Then make sure conversion tracking works before you spend anything. If you'd like a second pair of eyes before you start, <a href="/#audit">get a free website audit</a> and I'll show you what to fix on your site so your ad budget turns into enquiries, not just clicks.</p>
+""",
+  "faqs": [
+    ("What is a good monthly Google Ads budget for a small business?", "Multiply the leads you want each month by your industry's cost per lead. At LocaliQ's 2026 average of $66.69 per lead, 10 to 20 leads costs about $670 to $1,330 a month, but it ranges from around $300 in auto repair to over $2,600 for law firms."),
+    ("Can I run Google Ads with $10 a day?", "You can, but at the 2026 average search cost per click of $5.42, $10 a day buys fewer than two clicks a day. If you start small, keep the campaign to one service and one area so you collect useful data."),
+    ("Can Google Ads spend more than my daily budget?", "Yes. Most campaigns can spend up to twice the average daily budget on a single day, but Google won't charge you more than 30.4 times your average daily budget in a month."),
+    ("How long should I test a Google Ads budget before changing it?", "Give a new campaign four to six weeks with stable settings and working conversion tracking. Google recommends judging Smart Bidding over a period with at least 30 conversions."),
+    ("Does the budget include management fees?", "No. Your Google Ads budget is what you pay Google for clicks. If an agency or freelancer manages the account, their fee is separate."),
+  ],
+  "sources": [
+    ("LocaliQ: 2026 Search Advertising Benchmarks", "https://localiq.com/blog/search-advertising-benchmarks/"),
+    ("Google Ads Help: About average daily budgets", "https://support.google.com/google-ads/answer/6385083"),
+    ("Google Ads Help: About Smart Bidding", "https://support.google.com/google-ads/answer/7065882"),
+    ("Google Ads Help: About Target CPA bidding", "https://support.google.com/google-ads/answer/6268632"),
+    ("Google Ads Help: About Keyword Planner forecasts", "https://support.google.com/google-ads/answer/3022575"),
+    ('Google Ads Help: Fix "Limited by budget" status', "https://support.google.com/google-ads/answer/6385220"),
+    ("Google Local Services Ads Help: How leads work", "https://support.google.com/localservices/answer/7195435"),
+    ("Google Ads Help: Local Services Ads transition to Performance Max campaigns with pay-per-lead goals", "https://support.google.com/google-ads/answer/17213585"),
+  ],
+},
+{
   "slug": "squarespace-seo-settings",
   "category": "SEO",
   "date": "2026-12-28",
