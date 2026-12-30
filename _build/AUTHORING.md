@@ -8,6 +8,25 @@ the HTML is built here with Python and committed.
 
 1. Open `_build/CONTENT_PLAN.md`. Take the first topic marked `[ ]`.
    Skip any topic that overlaps an existing post in `_build/posts.py`.
+   Topics under "Problems people are asking about now" come first.
+
+## Finding problems on the Squarespace Forum
+
+Michael wants posts that solve problems people have right now. The Squarespace Forum
+(https://forum.squarespace.com/) is public, so read it with WebFetch; no sign-in is needed.
+
+- Before writing, open the forum thread(s) named next to the topic, or search the forum for
+  it, to see how people describe the problem and what they have already tried. Write the
+  post around that: the symptom in their words in the title or intro, then the fix.
+- The fix must come from official sources (Squarespace Help, Google, Meta and so on) read in
+  this run, not from forum replies. A forum thread shows the problem; it is not a source for
+  facts. Don't cite forum threads as sources for numbers.
+- Never copy forum posts, quote them, or name or describe forum users or their sites.
+- When fewer than 4 forum topics are left, read the latest topics in the SEO, Commerce,
+  Pages & Content and Squarespace products sections, and add new ones that come up again
+  and again (several threads, or a thread with many views) and that fit Michael's services.
+  Write each like the existing ones, with the section and thread title in brackets.
+- Never post, reply or sign in on the forum.
 2. Research it on the web. Use current, primary sources (official pricing pages,
    Google/Meta documentation, platform help centres, reputable industry studies).
    Every price, statistic and feature claim must come from a source you read today.
