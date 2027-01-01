@@ -21,6 +21,7 @@
 - [Facebook](https://web.facebook.com/adeyemi.michealoluwaseun.3)
 
 ## Guides
+- [Squarespace Order Confirmations and Form Emails Going to Spam? How to Fix It](https://mcre8tive.com/blog/squarespace-emails-going-to-spam/): Squarespace order confirmations usually land in spam when the From address uses your own domain, because the emails are sent by Squarespace rather than your email provider and can fail your domain's authentication checks.
 - [How Much Should a Small Business Spend on Google Ads per Month?](https://mcre8tive.com/blog/google-ads-budget/): Work your Google Ads budget out backwards: the number of leads you want each month multiplied by the cost per lead in your industry.
 - [Squarespace SEO: The Settings Most Sites Get Wrong](https://mcre8tive.com/blog/squarespace-seo-settings/): Squarespace handles the technical basics for you, including a sitemap, mobile layouts, structured data and redirects from extra domains.
 - [How to Show Up in ChatGPT, Gemini and Google AI Overviews as a Small Business](https://mcre8tive.com/blog/show-up-in-ai-search/): There's no separate trick for AI search.

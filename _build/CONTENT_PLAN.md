@@ -16,10 +16,10 @@ Mark done as `[x] YYYY-MM-DD slug`.
 - [x] 2026-12-25 show-up-in-ai-search
 - [x] 2026-12-28 squarespace-seo-settings
 - [x] 2026-12-30 google-ads-budget
+- [x] 2027-01-01 squarespace-emails-going-to-spam
 
 ## Problems people are asking about now
 Found on the Squarespace Forum, December 2026. Write the fix, not the complaint.
-- [ ] Squarespace confirmation and form emails going to spam: how to fix it (Commerce: "confirmation e-mails using own domain flagged spam")
 - [ ] My Squarespace site is slow on mobile: what you can actually fix for Core Web Vitals (SEO: "Terrible core web vitals score on mobile", "render-blocking JavaScript and CSS", "Site speed")
 - [ ] How to see where your Squarespace leads come from: UTM parameters, form hidden fields and GA4 (SEO: "capture UTM parameters in Squarespace form hidden fields", 13k views)
 - [ ] Strange traffic from China in Squarespace Analytics: what it is and what to do (SEO: "Traffic from China, and How to Handle It?", 16.7k views)

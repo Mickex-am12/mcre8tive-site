@@ -3,6 +3,122 @@
 
 POSTS = [
 {
+  "slug": "squarespace-emails-going-to-spam",
+  "category": "Web Design",
+  "date": "2027-01-01",
+  "read": "7 min read",
+  "title": "Squarespace Order Confirmations and Form Emails Going to Spam? How to Fix It",
+  "seo_title": "Squarespace Emails Going to Spam: How to Fix | M_Cre8tive",
+  "meta": "Squarespace emails in spam? Use the default From address with your own Reply-To, allowlist form-submission@squarespace.info and verify your domain.",
+  "summary": "Squarespace order confirmations usually land in spam when the From address uses your own domain, because the emails are sent by Squarespace rather than your email provider and can fail your domain's authentication checks. Squarespace's own fix is to use its default From address (no-reply@squarespace.info) and put your business email in the Reply-To field. Form submission emails come from form-submission@squarespace.info, so add that address to a filter or safe senders list. For Email Campaigns, verify your sending domain.",
+  "body": """
+<p>You've set up your Squarespace shop or contact form, everything looks right, and then a customer tells you their order confirmation went to spam. Or you find a week's worth of enquiries sitting in your own junk folder. It's one of the most common email problems on Squarespace, and it usually has a simple cause. Below I'll explain why it happens, then walk through the fixes for each type of email your site sends: customer notifications (order confirmations, receipts and so on), form submission emails, and Email Campaigns.</p>
+
+<h2>Why Squarespace emails end up in spam</h2>
+<p>Your site sends three different kinds of email, and they behave differently:</p>
+<ul>
+<li><strong>Customer notifications</strong>: order confirmations, payment receipts, shipping updates, account emails, donation receipts and invoices, sent to your customers.</li>
+<li><strong>Form submission emails</strong>: the copy of each form entry that's sent to you.</li>
+<li><strong>Email Campaigns</strong>: newsletters and marketing emails you send to a mailing list.</li>
+</ul>
+<p>All three are sent by Squarespace's mail servers, not by your own email provider. That matters because of how Gmail, Outlook and other providers decide what's trustworthy. They check three things, known as SPF, DKIM and DMARC:</p>
+<ul>
+<li><strong>SPF</strong> lists which servers are allowed to send email for your domain.</li>
+<li><strong>DKIM</strong> adds a digital signature that proves an email really came from your domain.</li>
+<li><strong>DMARC</strong> tells receiving servers what to do when an email claims to be from your domain but fails those checks.</li>
+</ul>
+<p>Google explains that DMARC passes or fails a message based on how closely the domain in the From address matches the domain that passed SPF or DKIM. If your domain's DMARC policy is set to "quarantine", failing messages go to the recipient's spam folder; if it's set to "reject", they're bounced back and never arrive at all. Google also says that when a third-party service sends email for you, you must make sure those messages pass SPF and DKIM.</p>
+<p>So if your order confirmations say they're from hello@yourbusiness.com, but they're sent by Squarespace's servers, your domain's checks may not recognise them. That's why Squarespace itself warns that using a custom domain email address in the From field "can sometimes cause emails to be marked as spam".</p>
+
+<h2>Fix 1: Use the default From address for customer notifications</h2>
+<p>This is the fix Squarespace recommends, and it's the one I start with for clients. You keep your own address for replies, but let Squarespace send from its own address, which its servers are authorised to use.</p>
+<ol>
+<li>Open <strong>Customer notifications</strong> in your site's settings.</li>
+<li>Click <strong>Business settings</strong> and find the <strong>Reply-To and From Email addresses</strong> section.</li>
+<li>Set the <strong>From Email</strong> to Squarespace's default address. Squarespace suggests no-reply@squarespace.info if customers are reporting spam, and it fills this address in automatically if you use a Gmail or Yahoo address.</li>
+<li>Put your real business address in the <strong>Reply-To Email</strong> field. Squarespace says this is the address customers reply to from automatic store emails, invoices and documents. It must be a valid address, or the emails won't send.</li>
+<li>Save, then place a test order (or ask a friend to) and check it arrives in the inbox for Gmail and Outlook addresses.</li>
+</ol>
+<p>Customers still see your site title as the sender name in most email apps, and their replies still reach you. Squarespace recommends choosing a site title that represents your brand for that reason, so check it's your business name rather than something like "My Site".</p>
+<p>While you're in the customer notifications panel, it's worth reading through your confirmation emails. A clear subject line and your business name at the top make it obvious to customers that the email is expected, which helps them trust it.</p>
+
+<h2>Fix 2: Stop form submission emails going to your own spam folder</h2>
+<p>Form submission emails are a slightly different problem: they're sent to you, not your customers, and a missed one can mean a lost lead. Squarespace sends them from form-submission@squarespace.info (it used to be no-reply@squarespace.info) to the email address set on each form. By default, that's the account email of the site owner or contributor who added the form.</p>
+<p>Squarespace's advice is to add form-submission@squarespace.info to a rule or filter that accepts all email from it. Here's how in the two most common inboxes:</p>
+<h3>Gmail or Google Workspace</h3>
+<ol>
+<li>If any form emails are already in Spam, open them and click <strong>Not spam</strong>.</li>
+<li>Click the search options in the Gmail search bar and enter form-submission@squarespace.info next to <strong>From</strong>.</li>
+<li>Click <strong>Create filter</strong>, tick <strong>Never send it to Spam</strong>, and click <strong>Create filter</strong> again.</li>
+</ol>
+<h3>Outlook.com, Hotmail or Outlook on the web</h3>
+<ol>
+<li>Go to <strong>Settings</strong>, then <strong>Mail</strong>, then <strong>Block or allow</strong>.</li>
+<li>Type form-submission@squarespace.info in the box for safe senders and add it.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p>Microsoft notes that your mailbox server's own junk filtering can still catch messages before they reach you, so if you're on a company Microsoft 365 account, your IT admin may need to allow the address too.</p>
+
+<h3>Check the form is sending to the right place</h3>
+<p>If form emails aren't arriving at all, not even in spam, check these before anything else:</p>
+<ul>
+<li><strong>The notification address.</strong> Each form can only send to one email address, set in the form block's Email Notifications settings. It's easy to forget it's still going to an old address or a former contributor's account.</li>
+<li><strong>Whether your site is still on a trial.</strong> Squarespace disables form emails on trial sites and recommends Google Drive or Mailchimp storage instead.</li>
+<li><strong>A second place to keep submissions.</strong> If your form has a required email field, submitters also appear under Form Submitters in the Lists &amp; Segments panel. Connecting Google Drive storage is another option; Squarespace sends a backup email if that connection fails, so the submission isn't lost.</li>
+</ul>
+<p>Once enquiries are reliably reaching you, the next step is making sure enough of them come in. My guide to <a href="/blog/website-visitors-no-enquiries/">why website visitors aren't turning into enquiries</a> covers that side.</p>
+
+<h2>Fix 3: Verify your domain for Email Campaigns</h2>
+<p>Email Campaigns work differently from customer notifications: here Squarespace asks you to verify the address and domain you send from, and it says verification is what keeps campaigns out of spam folders.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Where your domain is managed</th><th>What you need to do</th></tr></thead>
+<tbody>
+<tr><td>Registered or managed with Squarespace</td><td>Verifies automatically, with no DNS changes needed.</td></tr>
+<tr><td>Third-party registrar (GoDaddy, Namecheap and so on)</td><td>Complete the domain verification step. If it fails, Squarespace suggests using the Email Campaigns preset in your domain's DNS settings. DNS changes can take up to 48 hours.</td></tr>
+<tr><td>A free address such as Gmail</td><td>Squarespace sends from a generated sqspmail.com address that subscribers can see. It recommends a custom domain email instead.</td></tr>
+</tbody></table></div>
+<p>One thing to watch: if your domain's DMARC policy is set to reject, Squarespace won't let you use that sender address until the domain is verified.</p>
+
+<h2>Why this got stricter: Gmail and Outlook's sender rules</h2>
+<p>If your emails used to arrive fine and recently started going to spam, the big email providers have tightened their rules. Since 1 February 2024, Google has required everyone sending to Gmail accounts to set up SPF or DKIM, and asks senders to keep their spam rate below 0.3% (ideally below 0.1%). Senders of more than 5,000 messages a day must also have DMARC, with the From domain aligned.</p>
+<p>Microsoft followed with similar rules for Outlook.com, Hotmail and Live addresses from 5 May 2025, for domains sending more than 5,000 emails a day. It decided to reject messages that fail, rather than send them to Junk, and says safe sender lists won't get around it.</p>
+<p>Most small businesses don't send anywhere near 5,000 emails a day. But these rules are why emails from your domain that aren't properly authenticated are treated with more suspicion than they used to be, and why the fixes above matter.</p>
+
+<h2>If emails from your own domain still go to spam</h2>
+<p>Sometimes the problem isn't Squarespace but your domain's email setup in general, for example if everyday emails from your Google Workspace or Microsoft 365 account also land in spam. A few checks help:</p>
+<ul>
+<li><strong>Look at a message's full header.</strong> In Gmail, open the email, click More next to Reply, then Show original. You can paste the header into Google's free Admin Toolbox Messageheader tool to see what went wrong.</li>
+<li><strong>Add every service that sends for you to your SPF record.</strong> Google's contact form troubleshooting guide notes that the form itself is rarely the problem; it's usually how the sending service is authenticated. Each third-party sender needs to be included in your SPF record or set up with DKIM.</li>
+<li><strong>Don't jump straight to a strict DMARC policy.</strong> Google recommends starting with a policy of "none" and reading the reports before moving to quarantine or reject, so you don't block your own legitimate email.</li>
+</ul>
+<p>DNS records are easy to get slightly wrong, and a mistake can stop your business email working entirely, so if you're not comfortable editing them, get help.</p>
+
+<h2>What to do next</h2>
+<p>Start with the quick wins: switch your customer notifications to the default From address with your own Reply-To, set up a filter for form-submission@squarespace.info, and send yourself a test order and a test form entry. Then verify your domain if you use Email Campaigns. If you'd like me to look over your Squarespace setup, including forms, notifications and the rest of the site, <a href="/#audit">get a free website audit</a>. You can also see how I build and fix Squarespace sites on my <a href="/services/web-design/">web design page</a>.</p>
+""",
+  "faqs": [
+    ("Why are my Squarespace order confirmation emails going to spam?", "Usually because the From address uses your own domain while Squarespace's servers send the email, so it can fail your domain's SPF, DKIM or DMARC checks. Squarespace recommends using its default From address and putting your business email in the Reply-To field."),
+    ("What email address do Squarespace form submissions come from?", "Form submission emails come from form-submission@squarespace.info, which replaced no-reply@squarespace.info. Add it to a filter or safe senders list so enquiries don't land in spam."),
+    ("Will customers still be able to reply to me if I use Squarespace's From address?", "Yes. Replies go to the address in the Reply-To Email field, so set that to your business email. It must be a valid address, or the emails won't send."),
+    ("Why am I not getting form emails on my Squarespace trial site?", "Squarespace disables form emails on trial sites. It recommends connecting Google Drive or Mailchimp storage to collect submissions until the site is on a paid plan."),
+    ("Do I need to verify my domain for Squarespace Email Campaigns?", "Domains registered or managed with Squarespace verify automatically. Domains at another registrar need verifying, which Squarespace says keeps campaigns out of spam folders; DNS changes can take up to 48 hours."),
+  ],
+  "sources": [
+    ("Squarespace Help: Customize the email notifications your site sends", "https://support.squarespace.com/hc/en-us/articles/43010601832077-Customize-the-email-notifications-your-site-sends"),
+    ("Squarespace Help: Email notifications your site sends", "https://support.squarespace.com/hc/en-us/articles/360049390031-Customer-email-notifications"),
+    ("Squarespace Help: Set up form and newsletter storage", "https://support.squarespace.com/hc/en-us/articles/205814638-Set-up-form-and-newsletter-storage"),
+    ("Squarespace Help: Troubleshooting form issues", "https://support.squarespace.com/hc/en-us/articles/205813938-Troubleshooting-form-issues"),
+    ("Squarespace Help: Set up sender details for Email Campaigns", "https://support.squarespace.com/hc/en-us/articles/360001280728-Set-up-sender-details-for-Email-Campaigns"),
+    ("Google Workspace Help: Set up DMARC", "https://knowledge.workspace.google.com/admin/security/set-up-dmarc"),
+    ("Google Workspace Help: Troubleshoot Gmail not getting contact form messages", "https://knowledge.workspace.google.com/admin/support/troubleshooting/troubleshoot-gmail-not-getting-contact-form-messages?hl=en"),
+    ("Gmail Help: Email sender guidelines", "https://support.google.com/mail/answer/81126?hl=en"),
+    ("Gmail Help: Fix issues with valid emails in Spam", "https://support.google.com/mail/answer/16457426?hl=en"),
+    ("Gmail Help: Trace an email with its full header", "https://support.google.com/mail/answer/29436?hl=en"),
+    ("Microsoft Support: Block or allow (junk email settings)", "https://support.microsoft.com/en-us/outlook/block-or-allow-junk-email-settings"),
+    ("Microsoft Tech Community: Outlook's new requirements for high-volume senders", "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730"),
+  ],
+},
+{
   "slug": "google-ads-budget",
   "category": "Paid Ads",
   "date": "2026-12-30",
